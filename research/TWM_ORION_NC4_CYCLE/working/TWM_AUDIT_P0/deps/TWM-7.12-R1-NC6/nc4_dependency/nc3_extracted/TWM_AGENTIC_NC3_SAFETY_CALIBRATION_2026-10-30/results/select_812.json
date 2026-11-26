@@ -1,0 +1,234 @@
+{
+  "seed": 812,
+  "source_hash": "46b6d0db78e1757a780894a25b8e3d8401bca788b1b9cb9b8fa9b3e69f47da89",
+  "nc1_dev_invalid": 0,
+  "nc2_dev_invalid": 1,
+  "table": {
+    "NC1": {
+      "low": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 0,
+        "ce": 0.017130329232377523
+      },
+      "high": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 12,
+        "ce": 0.5056426980490053
+      },
+      "boundary": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 11,
+        "ce": 0.48021165281408223
+      }
+    },
+    "NC2_x0.75": {
+      "low": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 0,
+        "ce": 0.015169931865943514
+      },
+      "high": {
+        "n": 90,
+        "numeric_invalid": 3,
+        "errors": 12,
+        "ce": 0.3836002681710028
+      },
+      "boundary": {
+        "n": 90,
+        "numeric_invalid": 6,
+        "errors": 13,
+        "ce": 0.4378736266993408
+      }
+    },
+    "NC2_x1": {
+      "low": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 0,
+        "ce": 0.015146594404619169
+      },
+      "high": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 9,
+        "ce": 0.3303318423139097
+      },
+      "boundary": {
+        "n": 90,
+        "numeric_invalid": 1,
+        "errors": 8,
+        "ce": 0.32063975224099095
+      }
+    },
+    "NC2_x1.125": {
+      "low": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 0,
+        "ce": 0.01514760010413446
+      },
+      "high": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 9,
+        "ce": 0.3252941889356271
+      },
+      "boundary": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 7,
+        "ce": 0.30109710360931274
+      }
+    },
+    "NC2_x1.25": {
+      "low": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 0,
+        "ce": 0.015148900354301591
+      },
+      "high": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 9,
+        "ce": 0.32458602723967894
+      },
+      "boundary": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 7,
+        "ce": 0.29413424978514696
+      }
+    },
+    "NC2_x1.5": {
+      "low": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 0,
+        "ce": 0.015151605512656928
+      },
+      "high": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 9,
+        "ce": 0.3259036379171167
+      },
+      "boundary": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 7,
+        "ce": 0.29289996702133714
+      }
+    },
+    "NC2_x1.75": {
+      "low": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 0,
+        "ce": 0.015154353566177845
+      },
+      "high": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 9,
+        "ce": 0.3276937831765716
+      },
+      "boundary": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 7,
+        "ce": 0.29451077593572234
+      }
+    },
+    "NC2_x2": {
+      "low": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 0,
+        "ce": 0.015157141837311943
+      },
+      "high": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 9,
+        "ce": 0.3295130255325027
+      },
+      "boundary": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 7,
+        "ce": 0.29631970800598284
+      }
+    },
+    "NC2_x2.5": {
+      "low": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 0,
+        "ce": 0.01516284156768669
+      },
+      "high": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 9,
+        "ce": 0.33315927427192243
+      },
+      "boundary": {
+        "n": 90,
+        "numeric_invalid": 0,
+        "errors": 7,
+        "ce": 0.29997079644805014
+      }
+    }
+  },
+  "selected": {
+    "arm": "NC2",
+    "lambda": 5.0,
+    "multiplier": 1.25,
+    "dev_arm": "NC2_x1.25",
+    "fallback": false
+  },
+  "eligible": [
+    [
+      0.16986746379699028,
+      0.25,
+      1.25,
+      "NC2_x1.25"
+    ],
+    [
+      0.1702208945198808,
+      0.125,
+      1.125,
+      "NC2_x1.125"
+    ],
+    [
+      0.1705276217148868,
+      0.5,
+      1.5,
+      "NC2_x1.5"
+    ],
+    [
+      0.17142406837137472,
+      0.75,
+      1.75,
+      "NC2_x1.75"
+    ],
+    [
+      0.17233508368490733,
+      1.0,
+      2.0,
+      "NC2_x2"
+    ],
+    [
+      0.17416105791980457,
+      1.5,
+      2.5,
+      "NC2_x2.5"
+    ]
+  ],
+  "reference_numeric_lambda": 4.0
+}

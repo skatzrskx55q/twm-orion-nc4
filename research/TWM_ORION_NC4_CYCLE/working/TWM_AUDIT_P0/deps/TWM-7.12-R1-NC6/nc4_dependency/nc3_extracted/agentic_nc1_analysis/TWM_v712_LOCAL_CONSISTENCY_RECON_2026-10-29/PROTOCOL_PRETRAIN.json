@@ -1,0 +1,64 @@
+{
+  "study": "TWM v7.12 local-consistency approximation, new candidate, NOT the original lost v7.12",
+  "preregistration_date": "2026-10-29",
+  "hypothesis": "Train-only near-boundary counterfactuals fine-tune unary/pair energy jointly with frozen numeric head, improving compositional first-error performance without oracle inference.",
+  "history": "v7.11 and structural-replay FactorEnergy checkpoints + independent R1 numeric reconstruction, not original local_consistency weights",
+  "seeds": [
+    811,
+    812,
+    814
+  ],
+  "frozen": [
+    "all v7.11 / v7.10 parameters",
+    "pretrained NumericConfidence, lambda from R1 TRAIN-only validation"
+  ],
+  "updated": "FactorEnergy unary and pair heads only, initialized from factorized checkpoint",
+  "train": {
+    "examples": 720,
+    "replay": 240,
+    "diverse": 240,
+    "transfer": 120,
+    "boundary": 120,
+    "steps": 360,
+    "batch": 12,
+    "lr": 0.00015,
+    "weight_decay": 0.0002,
+    "gradient_clip": 3.0,
+    "train_only_local_dev": 120,
+    "criterion": "minimize validation CE only; no exam-based selection"
+  },
+  "open_diagnostic_exam": {
+    "base": 106400000,
+    "schedules": {
+      "standard": 30,
+      "scrambled_ood": 30,
+      "blockmix": 12,
+      "alternate": 12
+    },
+    "length": 90
+  },
+  "fresh_heldout_exam": {
+    "base": 174000000,
+    "schedules": {
+      "standard": 30,
+      "scrambled_ood": 30,
+      "blockmix": 12,
+      "alternate": 12
+    },
+    "length": 90,
+    "note": "fresh deterministic seeds withheld from all training and dev; same known grammar, not new physical rules"
+  },
+  "integrity": "selection() never imports reference_transition, reference_joint or numeric_legal. Teacher-state only for labels, external evaluation and until-first-error scoring",
+  "promotion_decision": "Diagnostic experiment only; no promotion solely from old opened exams. A fresh positive OOD result with preserved standard and numeric first-violation control would warrant follow-up independent test.",
+  "replication_exam": {
+    "base": 196000000,
+    "schedules": {
+      "standard": 30,
+      "scrambled_ood": 30,
+      "blockmix": 12,
+      "alternate": 12
+    },
+    "length": 90,
+    "note": "Additional replication declared AFTER reading the first fresh results. No further training/model selection. Must not be described as first preregistered blind test."
+  }
+}

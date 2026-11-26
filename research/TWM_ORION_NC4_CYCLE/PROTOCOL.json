@@ -1,0 +1,141 @@
+{
+  "project": "TWM ORION",
+  "stage": "NC4 candidate structured cycle; not baseline by default",
+  "status": "PREREGISTERED_BEFORE_TRAIN",
+  "parent": "Official original NC3 exact read-only weights per seed",
+  "seeds": [
+    811,
+    812,
+    814
+  ],
+  "splits": {
+    "train": {
+      "base": 801000000,
+      "episodes": 260,
+      "ticks": 16,
+      "amounts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "schedules": [
+        "standard",
+        "phase",
+        "scrambled",
+        "crossmix"
+      ]
+    },
+    "dev": {
+      "base": 802000000,
+      "episodes": 52,
+      "ticks": 16,
+      "amounts": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "schedules": [
+        "standard",
+        "phase",
+        "scrambled",
+        "crossmix"
+      ]
+    },
+    "dev_h90": {
+      "base": 803000000,
+      "episodes": 12,
+      "ticks": 90,
+      "amounts": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "schedules": [
+        "standard",
+        "scrambled_ood",
+        "alternate",
+        "blockmix"
+      ]
+    },
+    "exam": {
+      "base": 804000000,
+      "episodes": 32,
+      "ticks": 90,
+      "amounts": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "schedules": [
+        "standard",
+        "scrambled_ood",
+        "alternate",
+        "blockmix"
+      ]
+    },
+    "test": {
+      "base": 805000000,
+      "episodes": 32,
+      "ticks": 90,
+      "amounts": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "schedules": [
+        "scrambled_ood",
+        "alternate",
+        "blockmix"
+      ]
+    }
+  },
+  "train": {
+    "steps": 450,
+    "eval_steps": [
+      90,
+      180,
+      270,
+      360,
+      450
+    ],
+    "lr": 0.00045,
+    "batch": 128
+  },
+  "variants": {
+    "residual_reg003": 0.03,
+    "residual_reg15": 0.15
+  },
+  "no_leakage": [
+    "Exam/test entirely separate worldseed bases",
+    "Checkpoint selection on DEV before any EXAM or TEST",
+    "No programmed mask feasibility filter",
+    "Only generic effect delta serialization and unbounded hypothetical stocks",
+    "No gold mask in inference",
+    "No oracle state repair"
+  ],
+  "promotion_gate": {
+    "min_gain_exam_H90": "at least 10 percentage points vs matched NC3 across 96 episodes",
+    "test_amount_9_12": "nonnegative H90 delta and no excess numeric failures",
+    "standard_nonregression": "no standard subgroup H90 drop",
+    "numerical": "numeric first errors <= NC3",
+    "novel_law_family": "MUST test previously unseen law forms before general NC4 promotion; amount extrapolation alone insufficient"
+  }
+}

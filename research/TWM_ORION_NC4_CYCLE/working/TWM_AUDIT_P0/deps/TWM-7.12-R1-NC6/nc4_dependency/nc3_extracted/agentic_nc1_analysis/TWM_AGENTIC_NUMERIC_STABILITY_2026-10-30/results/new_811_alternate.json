@@ -1,0 +1,856 @@
+{
+  "seed": 811,
+  "schedule": "alternate",
+  "cases": [
+    {
+      "world_seed": 259110000,
+      "results": {
+        "v711": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "factorized": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "v712_R1": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "local_retrained": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "calibrated": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        }
+      }
+    },
+    {
+      "world_seed": 259110071,
+      "results": {
+        "v711": {
+          "first_error": 33,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 32,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 0
+          }
+        },
+        "factorized": {
+          "first_error": 69,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 68,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 0
+          }
+        },
+        "v712_R1": {
+          "first_error": 69,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 68,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 0
+          }
+        },
+        "local_retrained": {
+          "first_error": 69,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 68,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 0
+          }
+        },
+        "calibrated": {
+          "first_error": 69,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 68,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 0
+          }
+        }
+      }
+    },
+    {
+      "world_seed": 259110142,
+      "results": {
+        "v711": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "factorized": {
+          "first_error": 3,
+          "invalid_numeric_first": 1,
+          "error_type": "extra",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 2,
+          "horizons": {
+            "1": 1,
+            "4": 0,
+            "8": 0,
+            "16": 0,
+            "32": 0,
+            "90": 0
+          }
+        },
+        "v712_R1": {
+          "first_error": 9,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 8,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 0,
+            "32": 0,
+            "90": 0
+          }
+        },
+        "local_retrained": {
+          "first_error": 3,
+          "invalid_numeric_first": 1,
+          "error_type": "extra",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 2,
+          "horizons": {
+            "1": 1,
+            "4": 0,
+            "8": 0,
+            "16": 0,
+            "32": 0,
+            "90": 0
+          }
+        },
+        "calibrated": {
+          "first_error": 9,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 8,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 0,
+            "32": 0,
+            "90": 0
+          }
+        }
+      }
+    },
+    {
+      "world_seed": 259110213,
+      "results": {
+        "v711": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "factorized": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "v712_R1": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "local_retrained": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "calibrated": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        }
+      }
+    },
+    {
+      "world_seed": 259110284,
+      "results": {
+        "v711": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "factorized": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "v712_R1": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "local_retrained": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "calibrated": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        }
+      }
+    },
+    {
+      "world_seed": 259110355,
+      "results": {
+        "v711": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "factorized": {
+          "first_error": 12,
+          "invalid_numeric_first": 1,
+          "error_type": "extra",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 11,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 0,
+            "32": 0,
+            "90": 0
+          }
+        },
+        "v712_R1": {
+          "first_error": 21,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 20,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 0,
+            "90": 0
+          }
+        },
+        "local_retrained": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "calibrated": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        }
+      }
+    },
+    {
+      "world_seed": 259110426,
+      "results": {
+        "v711": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "factorized": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "v712_R1": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "local_retrained": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "calibrated": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        }
+      }
+    },
+    {
+      "world_seed": 259110497,
+      "results": {
+        "v711": {
+          "first_error": 3,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 2,
+          "horizons": {
+            "1": 1,
+            "4": 0,
+            "8": 0,
+            "16": 0,
+            "32": 0,
+            "90": 0
+          }
+        },
+        "factorized": {
+          "first_error": 3,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 2,
+          "horizons": {
+            "1": 1,
+            "4": 0,
+            "8": 0,
+            "16": 0,
+            "32": 0,
+            "90": 0
+          }
+        },
+        "v712_R1": {
+          "first_error": 3,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 2,
+          "horizons": {
+            "1": 1,
+            "4": 0,
+            "8": 0,
+            "16": 0,
+            "32": 0,
+            "90": 0
+          }
+        },
+        "local_retrained": {
+          "first_error": 3,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 2,
+          "horizons": {
+            "1": 1,
+            "4": 0,
+            "8": 0,
+            "16": 0,
+            "32": 0,
+            "90": 0
+          }
+        },
+        "calibrated": {
+          "first_error": 3,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 2,
+          "horizons": {
+            "1": 1,
+            "4": 0,
+            "8": 0,
+            "16": 0,
+            "32": 0,
+            "90": 0
+          }
+        }
+      }
+    },
+    {
+      "world_seed": 259110568,
+      "results": {
+        "v711": {
+          "first_error": 90,
+          "invalid_numeric_first": 0,
+          "error_type": "miss",
+          "first_violated_individual": null,
+          "complete_90": 0,
+          "prefix": 89,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 0
+          }
+        },
+        "factorized": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "v712_R1": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "local_retrained": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "calibrated": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        }
+      }
+    },
+    {
+      "world_seed": 259110639,
+      "results": {
+        "v711": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "factorized": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "v712_R1": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "local_retrained": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        },
+        "calibrated": {
+          "first_error": null,
+          "invalid_numeric_first": 0,
+          "error_type": null,
+          "first_violated_individual": null,
+          "complete_90": 1,
+          "prefix": 90,
+          "horizons": {
+            "1": 1,
+            "4": 1,
+            "8": 1,
+            "16": 1,
+            "32": 1,
+            "90": 1
+          }
+        }
+      }
+    }
+  ]
+}

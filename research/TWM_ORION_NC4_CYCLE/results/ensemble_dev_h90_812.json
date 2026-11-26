@@ -1,0 +1,212 @@
+{
+  "seed": 812,
+  "split": "dev_h90",
+  "summary": {
+    "matched_NC3": {
+      "H90": 9,
+      "n": 12,
+      "mean_prefix": 69.75
+    },
+    "norm_mean": {
+      "H90": 11,
+      "n": 12,
+      "mean_prefix": 84.92
+    },
+    "prob_mean": {
+      "H90": 11,
+      "n": 12,
+      "mean_prefix": 84.92
+    },
+    "raw_mean": {
+      "H90": 11,
+      "n": 12,
+      "mean_prefix": 87.17
+    },
+    "v811": {
+      "H90": 7,
+      "n": 12,
+      "mean_prefix": 56.17
+    },
+    "v812": {
+      "H90": 9,
+      "n": 12,
+      "mean_prefix": 69.75
+    },
+    "v814": {
+      "H90": 10,
+      "n": 12,
+      "mean_prefix": 77.25
+    }
+  },
+  "rows": [
+    {
+      "ws": 813573052,
+      "amount": 1,
+      "schedule": "standard",
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      }
+    },
+    {
+      "ws": 813573725,
+      "amount": 2,
+      "schedule": "scrambled_ood",
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      }
+    },
+    {
+      "ws": 813574398,
+      "amount": 3,
+      "schedule": "alternate",
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": 9,
+        "v812": null,
+        "v814": null
+      }
+    },
+    {
+      "ws": 813575071,
+      "amount": 5,
+      "schedule": "blockmix",
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": 18,
+        "v812": null,
+        "v814": null
+      }
+    },
+    {
+      "ws": 813575744,
+      "amount": 6,
+      "schedule": "standard",
+      "first": {
+        "matched_NC3": 20,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": 20,
+        "v814": null
+      }
+    },
+    {
+      "ws": 813576417,
+      "amount": 7,
+      "schedule": "scrambled_ood",
+      "first": {
+        "matched_NC3": 9,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": 5,
+        "v812": 9,
+        "v814": null
+      }
+    },
+    {
+      "ws": 813577090,
+      "amount": 8,
+      "schedule": "alternate",
+      "first": {
+        "matched_NC3": 1,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": 1,
+        "v814": null
+      }
+    },
+    {
+      "ws": 813577763,
+      "amount": 1,
+      "schedule": "blockmix",
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": 16,
+        "v812": null,
+        "v814": 16
+      }
+    },
+    {
+      "ws": 813578436,
+      "amount": 2,
+      "schedule": "standard",
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      }
+    },
+    {
+      "ws": 813579109,
+      "amount": 3,
+      "schedule": "scrambled_ood",
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      }
+    },
+    {
+      "ws": 813579782,
+      "amount": 5,
+      "schedule": "alternate",
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      }
+    },
+    {
+      "ws": 813580455,
+      "amount": 6,
+      "schedule": "blockmix",
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": 30,
+        "prob_mean": 30,
+        "raw_mean": 57,
+        "v811": 1,
+        "v812": null,
+        "v814": 13
+      }
+    }
+  ],
+  "duration": 36.3
+}

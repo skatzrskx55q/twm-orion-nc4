@@ -1,0 +1,19 @@
+{
+  "status": "FROZEN_BEFORE_STRESS",
+  "timestamp_utc": "2026-10-30T04:03:37.870868+00:00",
+  "purpose": "Exploratory numerical magnitude shift after primary exam was completed; no further tuning",
+  "scope": "Same transfer-only grammar and six entities, amount 5..8 instead of 1..3, not genuinely new causal laws",
+  "base": 359000000,
+  "seeds": [
+    811,
+    812,
+    814
+  ],
+  "episodes_per_seed": 12,
+  "length": 90,
+  "schedule": "scrambled_ood",
+  "amount_formula": "5 + episode_index % 4",
+  "world_seed_formula": "base + seed*10000 + episode_index*71",
+  "frozen_primary_protocol_sha256": "eb3c97f0b3d7561891ff95b1cef966f1927f02668bf3d74c2f7f29f224ad8c84",
+  "selection": "all checkpoints and calibration coefficients identical to primary exam"
+}

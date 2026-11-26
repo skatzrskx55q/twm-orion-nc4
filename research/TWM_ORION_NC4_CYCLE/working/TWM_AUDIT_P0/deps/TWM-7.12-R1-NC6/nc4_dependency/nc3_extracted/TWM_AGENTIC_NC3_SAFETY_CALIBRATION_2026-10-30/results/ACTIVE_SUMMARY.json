@@ -1,0 +1,20 @@
+{
+  "n": 24,
+  "teacher_actions_mean": 157.25,
+  "teacher_changed_mean": 87.66666666666667,
+  "NC1": {
+    "h90": 3,
+    "invalid_numeric_first": 0,
+    "mean_prefix": 15.375
+  },
+  "NC2": {
+    "h90": 4,
+    "invalid_numeric_first": 0,
+    "mean_prefix": 25.833
+  },
+  "NC3": {
+    "h90": 4,
+    "invalid_numeric_first": 0,
+    "mean_prefix": 25.833
+  }
+}

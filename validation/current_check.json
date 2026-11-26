@@ -1,0 +1,9 @@
+{
+  "name": "nc4",
+  "exit_code": 0,
+  "seconds": 28.04,
+  "command": [
+    "python",
+    "working/verify_release.py"
+  ]
+}

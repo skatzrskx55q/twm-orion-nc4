@@ -1,0 +1,57 @@
+{
+  "project": "TWM ORION",
+  "stage": "F24 post-selection informative independent stress suite",
+  "status": "PREREGISTERED_BEFORE_EXAM",
+  "frozen_primary_model": "NC3 3-checkpoint mean of 16-way mask softmax probabilities, chosen by earlier DEV, no retuning",
+  "suites": {
+    "high_amplitude": {
+      "base": 807000000,
+      "episodes": 32,
+      "amounts": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "schedules": [
+        "standard",
+        "scrambled_ood",
+        "alternate",
+        "blockmix"
+      ],
+      "profiles": [
+        "original"
+      ]
+    },
+    "typed_recombination": {
+      "base": 808000000,
+      "episodes": 32,
+      "amounts": [
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "schedules": [
+        "standard",
+        "scrambled_ood",
+        "alternate",
+        "blockmix"
+      ],
+      "profiles": [
+        "balanced",
+        "consume_bias",
+        "produce_bias",
+        "heldout_pattern"
+      ]
+    }
+  },
+  "state_initialization": "Capacity=max(original capacity, amount+5); stocks on even-index nodes=amount+2 (capped), odd-index=1; makes transfers feasible and puts states near resource limits",
+  "condition": "Match NC3 world seeds, template, external actions, teacher trajectory; stop evaluating each model after first incorrect state; no oracle repair ever; avoid misleading zero-action H90",
+  "promotion_gate": "Both suites must each have positive informative teacher changes and no H90 regression or increased numeric violations against matched NC3, plus original historical NC3 gate, and substantial gain in previously frozen independent EXAM.",
+  "limitations": [
+    "Modified initial stocks/limits are out-of-distribution and may affect generalization independent of law recombination.",
+    "This is not unseen causal law grammar, only new typed effect combinations."
+  ]
+}

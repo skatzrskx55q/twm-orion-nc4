@@ -1,0 +1,90 @@
+{
+  "decision": "ACCEPT_NC4_STRUCTURED_RELIABILITY_BASELINE",
+  "gate": {
+    "exam_H90_gain_at_least_10pp": true,
+    "original_standard_no_regression": true,
+    "historical_small_ood_gain": true,
+    "historical_large_ood_gain": true,
+    "informative_high_H90_gain": true,
+    "typed_recombination_no_regression": true,
+    "numeric_first_errors_nonincrease_all_suites": true,
+    "informative_teacher_activity": true,
+    "historic_NC3_reproduction_exact": true
+  },
+  "historical": {
+    "n": 168,
+    "NC3_H90": 115,
+    "NC4_H90": 131,
+    "gain_pp": 9.524,
+    "NC3_first_numeric": 5,
+    "NC4_first_numeric": 0,
+    "paired_both_correct": 109,
+    "NC4_only_correct": 22,
+    "NC3_only_correct": 6,
+    "paired_exact_p_exploratory": 0.0037192,
+    "paired_bootstrap_95pp_posthoc": [
+      3.571,
+      15.476
+    ],
+    "mean_teacher_changed_ticks": 83.54,
+    "mean_teacher_actions": 234.96,
+    "zero_teacher_actions_episodes": 5
+  },
+  "exam": {
+    "n": 96,
+    "NC3_H90": 73,
+    "NC4_H90": 83,
+    "gain_pp": 10.417,
+    "NC3_first_numeric": 3,
+    "NC4_first_numeric": 0,
+    "paired_both_correct": 69,
+    "NC4_only_correct": 14,
+    "NC3_only_correct": 4,
+    "paired_exact_p_exploratory": 0.0308838,
+    "paired_bootstrap_95pp_posthoc": [
+      2.083,
+      18.75
+    ],
+    "mean_teacher_changed_ticks": 67.7,
+    "mean_teacher_actions": 176.91,
+    "zero_teacher_actions_episodes": 8
+  },
+  "high_stress": {
+    "n": 96,
+    "NC3_H90": 59,
+    "NC4_H90": 87,
+    "gain_pp": 29.167,
+    "NC3_first_numeric": 0,
+    "NC4_first_numeric": 0,
+    "paired_both_correct": 57,
+    "NC4_only_correct": 30,
+    "NC3_only_correct": 2,
+    "paired_exact_p_exploratory": 2e-07,
+    "paired_bootstrap_95pp_posthoc": [
+      19.792,
+      38.542
+    ],
+    "mean_teacher_changed_ticks": 74.33,
+    "mean_teacher_actions": 150.31,
+    "zero_teacher_actions_episodes": 0
+  },
+  "typed_stress": {
+    "n": 96,
+    "NC3_H90": 37,
+    "NC4_H90": 43,
+    "gain_pp": 6.25,
+    "NC3_first_numeric": 8,
+    "NC4_first_numeric": 3,
+    "paired_both_correct": 32,
+    "NC4_only_correct": 11,
+    "NC3_only_correct": 5,
+    "paired_exact_p_exploratory": 0.2101135,
+    "paired_bootstrap_95pp_posthoc": [
+      -2.083,
+      14.583
+    ],
+    "mean_teacher_changed_ticks": 52.91,
+    "mean_teacher_actions": 92.0,
+    "zero_teacher_actions_episodes": 0
+  }
+}

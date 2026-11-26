@@ -1,0 +1,22 @@
+V2 EVAL 814 dev_h90 8
+V2 EVAL 814 dev_h90 16
+{
+  "NC3": {
+    "H90": 8,
+    "n": 16,
+    "num_invalid": 0,
+    "mean_prefix": 52.06
+  },
+  "long_reg003": {
+    "H90": 6,
+    "n": 16,
+    "num_invalid": 2,
+    "mean_prefix": 39.44
+  },
+  "long_reg15": {
+    "H90": 7,
+    "n": 16,
+    "num_invalid": 3,
+    "mean_prefix": 46.81
+  }
+}

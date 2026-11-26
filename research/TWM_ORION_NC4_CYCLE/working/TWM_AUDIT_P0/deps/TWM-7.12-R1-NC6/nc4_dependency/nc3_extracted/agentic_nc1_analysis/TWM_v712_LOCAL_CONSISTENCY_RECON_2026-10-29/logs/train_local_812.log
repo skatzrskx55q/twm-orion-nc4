@@ -1,0 +1,5 @@
+LOCAL TRAIN 812 step 1 loss 0.21136 dev 0.13493 best 1
+LOCAL TRAIN 812 step 120 loss 0.83055 dev 0.0624 best 120
+LOCAL TRAIN 812 step 240 loss 0.09111 dev 0.06003 best 240
+LOCAL TRAIN 812 step 360 loss 0.67226 dev 0.06138 best 240
+LOCAL COMPLETE 812 best 240 time 3.12

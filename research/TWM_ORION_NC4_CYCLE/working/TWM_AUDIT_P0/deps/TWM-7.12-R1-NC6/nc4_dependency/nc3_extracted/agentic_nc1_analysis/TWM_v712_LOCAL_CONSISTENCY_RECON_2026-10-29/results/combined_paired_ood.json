@@ -1,0 +1,11 @@
+{
+  "gains": 37,
+  "losses": 9,
+  "same": 134,
+  "paired_bootstrap95_pp": [
+    8.88888888888889,
+    22.22222222222222
+  ],
+  "mean_pp": 15.555555555555555,
+  "note": "conditional on fixed three model seeds and two test splits, resampling episodes within model-seed/split; not independent model-retraining CI"
+}

@@ -1,0 +1,30 @@
+{
+  "release": "0.1.0-research",
+  "id": "orion-nc4",
+  "original_archive": "TWM_ORION_NC4_COMPLETE_2026-11-06.zip",
+  "original_archive_sha256": "3d108ecdc71fb387c996957fbfdc075744f7e0146c862779000b7eb5baa45cee",
+  "native_directory": "research/TWM_ORION_NC4_CYCLE",
+  "commands": {
+    "check": [
+      "working/verify_release.py"
+    ],
+    "demo": [
+      "working/ensemble_informative.py",
+      "--seed",
+      "811",
+      "--suite",
+      "high_amplitude"
+    ]
+  },
+  "current_check": {
+    "name": "nc4",
+    "exit_code": 0,
+    "seconds": 28.04,
+    "command": [
+      "python",
+      "working/verify_release.py"
+    ]
+  },
+  "historical_status": "Accepted historical structured baseline",
+  "source_licenses": []
+}

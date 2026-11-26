@@ -1,0 +1,60 @@
+{
+  "project": "TWM ORION",
+  "version": "NC4",
+  "baseline_role": "structured NC3-domain reliability ensemble",
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "source_ref": "Original NC3 source and frozen weights in working/TWM_AUDIT_P0/deps/...",
+  "weights": [
+    {
+      "path": "working/TWM_AUDIT_P0/deps/TWM-7.12-R1-NC6/nc4_dependency/nc3_extracted/TWM_AGENTIC_NC2_SCALE_EXPERIMENT_2026-10-30/checkpoints/nc2_local_811.pt",
+      "sha256": "71e1ab1a7d7bf59121059582094efd2464507cd87ee97ba87f4556848c37ffc5",
+      "bytes": 645603
+    },
+    {
+      "path": "working/TWM_AUDIT_P0/deps/TWM-7.12-R1-NC6/nc4_dependency/nc3_extracted/TWM_AGENTIC_NC2_SCALE_EXPERIMENT_2026-10-30/checkpoints/nc2_local_812.pt",
+      "sha256": "3311f6cce8ce228db519fe23965081dd85fbe8c544345dd3e0c816e1ba97b8fb",
+      "bytes": 645603
+    },
+    {
+      "path": "working/TWM_AUDIT_P0/deps/TWM-7.12-R1-NC6/nc4_dependency/nc3_extracted/TWM_AGENTIC_NC2_SCALE_EXPERIMENT_2026-10-30/checkpoints/nc2_local_814.pt",
+      "sha256": "a62de92792a830a639d8056e452fc7da8c1953882958b1841583acef855b635f",
+      "bytes": 645603
+    }
+  ],
+  "original_calibrations": [
+    {
+      "path": "working/TWM_AUDIT_P0/deps/TWM-7.12-R1-NC6/nc4_dependency/nc3_extracted/TWM_AGENTIC_NC3_SAFETY_CALIBRATION_2026-10-30/results/select_811.json",
+      "sha256": "5d0f49de421ae50d19f168ec4050bf89269b7f90dde12c6601d106bcc45fb2c3"
+    },
+    {
+      "path": "working/TWM_AUDIT_P0/deps/TWM-7.12-R1-NC6/nc4_dependency/nc3_extracted/TWM_AGENTIC_NC3_SAFETY_CALIBRATION_2026-10-30/results/select_812.json",
+      "sha256": "eabcaf5ec1745c0842f59cf640ecbdc6072820f885e41a3ac7d35716e48ffc09"
+    },
+    {
+      "path": "working/TWM_AUDIT_P0/deps/TWM-7.12-R1-NC6/nc4_dependency/nc3_extracted/TWM_AGENTIC_NC3_SAFETY_CALIBRATION_2026-10-30/results/select_814.json",
+      "sha256": "5886bac1e06a90adf1a44a7f7092782d08f1e9571d373291bde9fb88c6873441"
+    }
+  ],
+  "upstream_history": {
+    "path": "upstream_F22_F23_RESEARCH_CYCLE_2026-11-05.zip",
+    "sha256": "62f109c679e7160bcd14c87296c78bd617a225b84e497a848300b1d09056d97c",
+    "bytes": 50596467
+  },
+  "inference": {
+    "selector": "mean(softmax(s_NC3_811),softmax(s_NC3_812),softmax(s_NC3_814))",
+    "checkpoint_modifications": 0,
+    "teacher_inference": false,
+    "hard_numeric_filter": false,
+    "state_repair": false
+  },
+  "tests_done": [
+    "All 168 historic NC3 matched baseline episode first-error and numeric records byte-for-byte semantically",
+    "96 independent new EXAM",
+    "96 informative large action OOD",
+    "96 novel typed-mode recombination OOD",
+    "Clean replay of 9 new EXAM episodes (3 per original seed)",
+    "Excluded vacuous 96-episode amount9-12 test from promotion"
+  ]
+}

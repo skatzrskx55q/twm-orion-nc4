@@ -1,0 +1,301 @@
+{
+  "standard_amount_1_3": {
+    "n": 60,
+    "teacher_mean_actions_90": 261.8833333333333,
+    "teacher_mean_changed_ticks_90": 90,
+    "v712_R1": {
+      "h90": 54,
+      "h32": 54,
+      "invalid_numeric_first": 0,
+      "mean_prefix": 81.93333333333334,
+      "error_types": {
+        "miss": 6,
+        "extra": 0,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 17,
+        "812": 18,
+        "814": 19
+      }
+    },
+    "local_retrained": {
+      "h90": 58,
+      "h32": 58,
+      "invalid_numeric_first": 0,
+      "mean_prefix": 87.33333333333333,
+      "error_types": {
+        "miss": 2,
+        "extra": 0,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 18,
+        "812": 20,
+        "814": 20
+      }
+    },
+    "NC1": {
+      "h90": 58,
+      "h32": 58,
+      "invalid_numeric_first": 0,
+      "mean_prefix": 87.33333333333333,
+      "error_types": {
+        "miss": 2,
+        "extra": 0,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 18,
+        "812": 20,
+        "814": 20
+      }
+    },
+    "NC2": {
+      "h90": 58,
+      "h32": 58,
+      "invalid_numeric_first": 0,
+      "mean_prefix": 87.33333333333333,
+      "error_types": {
+        "miss": 2,
+        "extra": 0,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 18,
+        "812": 20,
+        "814": 20
+      }
+    }
+  },
+  "scrambled_ood_amount_1_3": {
+    "n": 72,
+    "teacher_mean_actions_90": 284.4166666666667,
+    "teacher_mean_changed_ticks_90": 88.61111111111111,
+    "v712_R1": {
+      "h90": 15,
+      "h32": 34,
+      "invalid_numeric_first": 0,
+      "mean_prefix": 39.06944444444444,
+      "error_types": {
+        "miss": 39,
+        "extra": 17,
+        "both": 1,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 1,
+        "812": 12,
+        "814": 2
+      }
+    },
+    "local_retrained": {
+      "h90": 19,
+      "h32": 38,
+      "invalid_numeric_first": 1,
+      "mean_prefix": 45.458333333333336,
+      "error_types": {
+        "miss": 15,
+        "extra": 38,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 1,
+        "812": 17,
+        "814": 1
+      }
+    },
+    "NC1": {
+      "h90": 41,
+      "h32": 62,
+      "invalid_numeric_first": 0,
+      "mean_prefix": 71.20833333333333,
+      "error_types": {
+        "miss": 26,
+        "extra": 5,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 9,
+        "812": 19,
+        "814": 13
+      }
+    },
+    "NC2": {
+      "h90": 49,
+      "h32": 64,
+      "invalid_numeric_first": 0,
+      "mean_prefix": 74.69444444444444,
+      "error_types": {
+        "miss": 18,
+        "extra": 5,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 9,
+        "812": 22,
+        "814": 18
+      }
+    }
+  },
+  "scrambled_ood_amount_5_8": {
+    "n": 36,
+    "teacher_mean_actions_90": 134.75,
+    "teacher_mean_changed_ticks_90": 66.61111111111111,
+    "v712_R1": {
+      "h90": 3,
+      "h32": 4,
+      "invalid_numeric_first": 11,
+      "mean_prefix": 12.86111111111111,
+      "error_types": {
+        "miss": 20,
+        "extra": 12,
+        "both": 1,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 0,
+        "812": 2,
+        "814": 1
+      }
+    },
+    "local_retrained": {
+      "h90": 3,
+      "h32": 6,
+      "invalid_numeric_first": 13,
+      "mean_prefix": 14.444444444444445,
+      "error_types": {
+        "miss": 16,
+        "extra": 17,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 0,
+        "812": 2,
+        "814": 1
+      }
+    },
+    "NC1": {
+      "h90": 5,
+      "h32": 11,
+      "invalid_numeric_first": 7,
+      "mean_prefix": 24.694444444444443,
+      "error_types": {
+        "miss": 23,
+        "extra": 8,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 0,
+        "812": 2,
+        "814": 3
+      }
+    },
+    "NC2": {
+      "h90": 13,
+      "h32": 14,
+      "invalid_numeric_first": 8,
+      "mean_prefix": 38.638888888888886,
+      "error_types": {
+        "miss": 14,
+        "extra": 9,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 0,
+        "812": 6,
+        "814": 7
+      }
+    }
+  },
+  "scrambled_ood_amount_9_12": {
+    "n": 36,
+    "teacher_mean_actions_90": 0,
+    "teacher_mean_changed_ticks_90": 0,
+    "v712_R1": {
+      "h90": 31,
+      "h32": 31,
+      "invalid_numeric_first": 5,
+      "mean_prefix": 77.80555555555556,
+      "error_types": {
+        "miss": 0,
+        "extra": 5,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 9,
+        "812": 12,
+        "814": 10
+      }
+    },
+    "local_retrained": {
+      "h90": 31,
+      "h32": 31,
+      "invalid_numeric_first": 5,
+      "mean_prefix": 77.63888888888889,
+      "error_types": {
+        "miss": 0,
+        "extra": 5,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 9,
+        "812": 12,
+        "814": 10
+      }
+    },
+    "NC1": {
+      "h90": 33,
+      "h32": 34,
+      "invalid_numeric_first": 3,
+      "mean_prefix": 83.97222222222223,
+      "error_types": {
+        "miss": 0,
+        "extra": 3,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 9,
+        "812": 12,
+        "814": 12
+      }
+    },
+    "NC2": {
+      "h90": 33,
+      "h32": 34,
+      "invalid_numeric_first": 3,
+      "mean_prefix": 83.97222222222223,
+      "error_types": {
+        "miss": 0,
+        "extra": 3,
+        "both": 0,
+        "state_only": 0
+      },
+      "by_seed": {
+        "811": 9,
+        "812": 12,
+        "814": 12
+      }
+    }
+  },
+  "gate": {
+    "high_gain_ge3": true,
+    "standard_drop_le1": true,
+    "small_ood_drop_le2": true,
+    "numeric_nonincrease": false,
+    "pass": false
+  }
+}

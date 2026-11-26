@@ -1,0 +1,5 @@
+DATA train 812 17100 seconds 204.04
+DATA dev 812 2700 seconds 34.24
+NC3 DEV {'accuracy': 0.94963, 'correct': 2564, 'H90': 10, 'n': 2700}
+TRAIN V2 812 long_reg003 {'accuracy': 0.96, 'correct': 2592, 'H90': 15, 'n': 2700, 'ce': 0.140253} alpha 1.0 step 600
+TRAIN V2 812 long_reg15 {'accuracy': 0.955926, 'correct': 2581, 'H90': 15, 'n': 2700, 'ce': 0.1534} alpha 1.0 step 500

@@ -1,0 +1,5 @@
+INFO 811 high_amplitude 8
+INFO 811 high_amplitude 16
+INFO 811 high_amplitude 24
+INFO 811 high_amplitude 32
+INFORMATIVE 811 high_amplitude H90 {'matched_NC3': 17, 'prob_mean': 28} numeric {'matched_NC3': 0, 'prob_mean': 0} mean_teacher_changed 74.34375 mean_teacher_actions 149.84375 duration 73.4

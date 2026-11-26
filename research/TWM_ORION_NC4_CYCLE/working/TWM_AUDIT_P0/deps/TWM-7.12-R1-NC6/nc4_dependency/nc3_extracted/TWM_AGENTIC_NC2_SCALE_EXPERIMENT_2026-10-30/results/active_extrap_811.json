@@ -1,0 +1,437 @@
+{
+  "seed": 811,
+  "cases": [
+    {
+      "world_seed": 501110000,
+      "amount": 9,
+      "teacher_actions": 161,
+      "teacher_changed_ticks": 86,
+      "results": {
+        "v712_R1": {
+          "first_error": 8,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 7
+        },
+        "local_retrained": {
+          "first_error": 8,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 7
+        },
+        "NC1": {
+          "first_error": 8,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 7
+        },
+        "NC2": {
+          "first_error": 8,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 7
+        }
+      }
+    },
+    {
+      "world_seed": 501110131,
+      "amount": 10,
+      "teacher_actions": 160,
+      "teacher_changed_ticks": 88,
+      "results": {
+        "v712_R1": {
+          "first_error": 2,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        },
+        "local_retrained": {
+          "first_error": 8,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 7
+        },
+        "NC1": {
+          "first_error": 8,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 7
+        },
+        "NC2": {
+          "first_error": 8,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 7
+        }
+      }
+    },
+    {
+      "world_seed": 501110262,
+      "amount": 11,
+      "teacher_actions": 148,
+      "teacher_changed_ticks": 88,
+      "results": {
+        "v712_R1": {
+          "first_error": 1,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 0
+        },
+        "local_retrained": {
+          "first_error": 2,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        },
+        "NC1": {
+          "first_error": 2,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        },
+        "NC2": {
+          "first_error": 2,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        }
+      }
+    },
+    {
+      "world_seed": 501110393,
+      "amount": 12,
+      "teacher_actions": 153,
+      "teacher_changed_ticks": 89,
+      "results": {
+        "v712_R1": {
+          "first_error": 2,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        },
+        "local_retrained": {
+          "first_error": 2,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        },
+        "NC1": {
+          "first_error": 2,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        },
+        "NC2": {
+          "first_error": 2,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        }
+      }
+    },
+    {
+      "world_seed": 501110524,
+      "amount": 9,
+      "teacher_actions": 157,
+      "teacher_changed_ticks": 89,
+      "results": {
+        "v712_R1": {
+          "first_error": 13,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 12
+        },
+        "local_retrained": {
+          "first_error": 13,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 12
+        },
+        "NC1": {
+          "first_error": 13,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 12
+        },
+        "NC2": {
+          "first_error": 13,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 12
+        }
+      }
+    },
+    {
+      "world_seed": 501110655,
+      "amount": 10,
+      "teacher_actions": 149,
+      "teacher_changed_ticks": 86,
+      "results": {
+        "v712_R1": {
+          "first_error": 2,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        },
+        "local_retrained": {
+          "first_error": 5,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 4
+        },
+        "NC1": {
+          "first_error": 5,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 4
+        },
+        "NC2": {
+          "first_error": 5,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 4
+        }
+      }
+    },
+    {
+      "world_seed": 501110786,
+      "amount": 11,
+      "teacher_actions": 163,
+      "teacher_changed_ticks": 89,
+      "results": {
+        "v712_R1": {
+          "first_error": 1,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 0
+        },
+        "local_retrained": {
+          "first_error": 4,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 3
+        },
+        "NC1": {
+          "first_error": 4,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 3
+        },
+        "NC2": {
+          "first_error": 4,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 3
+        }
+      }
+    },
+    {
+      "world_seed": 501110917,
+      "amount": 12,
+      "teacher_actions": 159,
+      "teacher_changed_ticks": 86,
+      "results": {
+        "v712_R1": {
+          "first_error": 2,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        },
+        "local_retrained": {
+          "first_error": 6,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 5
+        },
+        "NC1": {
+          "first_error": 6,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 5
+        },
+        "NC2": {
+          "first_error": 6,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 5
+        }
+      }
+    },
+    {
+      "world_seed": 501111048,
+      "amount": 9,
+      "teacher_actions": 153,
+      "teacher_changed_ticks": 87,
+      "results": {
+        "v712_R1": {
+          "first_error": 6,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 5
+        },
+        "local_retrained": {
+          "first_error": 6,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 5
+        },
+        "NC1": {
+          "first_error": 6,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 5
+        },
+        "NC2": {
+          "first_error": 6,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 5
+        }
+      }
+    },
+    {
+      "world_seed": 501111179,
+      "amount": 10,
+      "teacher_actions": 149,
+      "teacher_changed_ticks": 84,
+      "results": {
+        "v712_R1": {
+          "first_error": 1,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 0
+        },
+        "local_retrained": {
+          "first_error": 7,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 6
+        },
+        "NC1": {
+          "first_error": 7,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 6
+        },
+        "NC2": {
+          "first_error": 7,
+          "error_type": "both",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 6
+        }
+      }
+    },
+    {
+      "world_seed": 501111310,
+      "amount": 11,
+      "teacher_actions": 158,
+      "teacher_changed_ticks": 86,
+      "results": {
+        "v712_R1": {
+          "first_error": 1,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 0
+        },
+        "local_retrained": {
+          "first_error": 2,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        },
+        "NC1": {
+          "first_error": 2,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        },
+        "NC2": {
+          "first_error": 2,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 1
+        }
+      }
+    },
+    {
+      "world_seed": 501111441,
+      "amount": 12,
+      "teacher_actions": 154,
+      "teacher_changed_ticks": 87,
+      "results": {
+        "v712_R1": {
+          "first_error": 1,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 0
+        },
+        "local_retrained": {
+          "first_error": 1,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 0
+        },
+        "NC1": {
+          "first_error": 1,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 0
+        },
+        "NC2": {
+          "first_error": 1,
+          "error_type": "miss",
+          "invalid_numeric_first": 0,
+          "complete_90": 0,
+          "prefix": 0
+        }
+      }
+    }
+  ]
+}

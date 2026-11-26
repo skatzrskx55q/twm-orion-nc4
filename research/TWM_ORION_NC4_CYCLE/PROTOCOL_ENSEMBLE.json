@@ -1,0 +1,57 @@
+{
+  "project": "TWM ORION",
+  "stage": "F24 ensemble NC3 RELIABILITY CANDIDATE, not automatic NC4",
+  "status": "FROZEN_BEFORE_INDEPENDENT_EXAM",
+  "source": "Original three NC3 checkpoint seeds 811,812,814. No new training/teacher in inference.",
+  "selection": "On prior DEV H90 (12 episodes per seed) prob_mean 33/36 vs matched NC3 27/36 and other aggregators 32/36; select prob_mean BEFORE unseen exam and stress",
+  "primary": "prob_mean",
+  "controls": [
+    "matched_NC3",
+    "norm_mean",
+    "raw_mean",
+    "v811",
+    "v812",
+    "v814"
+  ],
+  "existing_unopened_splits": "Use independent splits exam and test from preregistered PROTOCOL.json SHA256 191d07b122c33b87e8980e376fa65da32f47f82bc4c3652beddacf641c315d43",
+  "new_typed_recombination_test": {
+    "base": 806000000,
+    "episodes": 32,
+    "ticks": 90,
+    "amounts": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      11
+    ],
+    "schedules": [
+      "standard",
+      "scrambled_ood",
+      "alternate",
+      "blockmix"
+    ],
+    "profiles": [
+      "balanced",
+      "consume_bias",
+      "produce_bias",
+      "heldout_pattern"
+    ],
+    "seed_formula": "base + NC3_seed*13021 + episode*673"
+  },
+  "promotion_gate": {
+    "minimum_net_exam_gain": "at least +10 percentage points H90 on same 96 exams vs matched NC3",
+    "test_amount_9_12": "H90 non-regression vs matched NC3 on 96 extrapolation cases",
+    "novel_types": "H90 non-regression on heldout typed recombinations, at least 96 episodes",
+    "numeric": "numeric invalid first errors non-increase on OOD sets",
+    "historical": "replay historic NC3 gate on 168 episodes, standard H90 no regression",
+    "causal": "No inference reference_joint/reference_transition/mask hard filter; does not claim causal law discovery or new graph creation"
+  },
+  "limitations": [
+    "Ensemble is 3x NC3 inference, not unified new latent-mechanism model",
+    "The 24 candidate masks are same fixed NC3 grammar; no new entity creation",
+    "The original NC3 historic eval is first-error teacher-state protocol, not true off-manifold recovery",
+    "No hyperparameter changes after EXAM."
+  ]
+}

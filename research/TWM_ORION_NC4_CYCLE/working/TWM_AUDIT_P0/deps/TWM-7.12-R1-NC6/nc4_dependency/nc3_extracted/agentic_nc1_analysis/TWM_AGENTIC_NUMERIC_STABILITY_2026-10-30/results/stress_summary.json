@@ -1,0 +1,20 @@
+{
+  "v712_R1": {
+    "n": 36,
+    "complete_90": 2,
+    "invalid_numeric_first": 10,
+    "mean_prefix": 11.11111111111111
+  },
+  "local_retrained": {
+    "n": 36,
+    "complete_90": 4,
+    "invalid_numeric_first": 12,
+    "mean_prefix": 15.36111111111111
+  },
+  "calibrated": {
+    "n": 36,
+    "complete_90": 5,
+    "invalid_numeric_first": 7,
+    "mean_prefix": 22.305555555555557
+  }
+}

@@ -1,0 +1,23 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+811 standard 20 {'v711': 19, 'factorized': 18, 'v712_R1': 18, 'local_retrained': 19, 'calibrated': 19} seconds 0.0
+811 scrambled_ood 30 {'v711': 0, 'factorized': 0, 'v712_R1': 1, 'local_retrained': 1, 'calibrated': 8} seconds 0.0
+811 blockmix 10 {'v711': 0, 'factorized': 0, 'v712_R1': 2, 'local_retrained': 1, 'calibrated': 4} seconds 0.0
+811 alternate 10 {'v711': 7, 'factorized': 6, 'v712_R1': 6, 'local_retrained': 7, 'calibrated': 7} seconds 0.0
+812 standard 20 {'v711': 19, 'factorized': 19, 'v712_R1': 20, 'local_retrained': 20, 'calibrated': 20} seconds 0.0
+812 scrambled_ood 30 {'v711': 0, 'factorized': 0, 'v712_R1': 13, 'local_retrained': 23, 'calibrated': 27} seconds 0.0
+812 blockmix 10 {'v711': 0, 'factorized': 1, 'v712_R1': 7, 'local_retrained': 6, 'calibrated': 9} seconds 2.41
+812 alternate 10 {'v711': 7, 'factorized': 7, 'v712_R1': 9, 'local_retrained': 9, 'calibrated': 9} seconds 5.26
+814 standard 20 {'v711': 7, 'factorized': 20, 'v712_R1': 20, 'local_retrained': 20, 'calibrated': 20} seconds 11.13
+814 scrambled_ood 30 {'v711': 1, 'factorized': 0, 'v712_R1': 1, 'local_retrained': 8, 'calibrated': 18} seconds 10.46
+814 blockmix 10 {'v711': 0, 'factorized': 0, 'v712_R1': 1, 'local_retrained': 0, 'calibrated': 6} seconds 3.81
+814 alternate 10 {'v711': 8, 'factorized': 7, 'v712_R1': 7, 'local_retrained': 9, 'calibrated': 9} seconds 4.65
+FINAL {"standard": {"v711": [45, 60, 1], "factorized": [57, 60, 1], "v712_R1": [58, 60, 0], "local_retrained": [59, 60, 0], "calibrated": [59, 60, 0]}, "scrambled_ood": {"v711": [1, 90, 5], "factorized": [0, 90, 11], "v712_R1": [15, 90, 1], "local_retrained": [32, 90, 4], "calibrated": [53, 90, 0]}, "blockmix": {"v711": [0, 30, 0], "factorized": [1, 30, 6], "v712_R1": [10, 30, 0], "local_retrained": [7, 30, 1], "calibrated": [19, 30, 0]}, "alternate": {"v711": [22, 30, 1], "factorized": [20, 30, 5], "v712_R1": [22, 30, 0], "local_retrained": [25, 30, 1], "calibrated": [25, 30, 0]}}

@@ -1,0 +1,170 @@
+{
+  "project": "TWM ORION",
+  "stage": "NC4 STRUCTURED V2 LONG-PREFIX",
+  "status": "FROZEN_BEFORE_TRAIN",
+  "prior_cycle_sha256": "191d07b122c33b87e8980e376fa65da32f47f82bc4c3652beddacf641c315d43",
+  "seeds": [
+    811,
+    812,
+    814
+  ],
+  "hypothesis": "Long teacher-prefix states and mixed typed action modes can improve causal H90 vs frozen NC3 without posthoc safety filters",
+  "splits": {
+    "train": {
+      "base": 811000000,
+      "episodes": 190,
+      "ticks": 90,
+      "amounts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "schedules": [
+        "standard",
+        "phase",
+        "scrambled",
+        "crossmix"
+      ],
+      "profiles": [
+        "original",
+        "balanced",
+        "consume_bias",
+        "produce_bias"
+      ]
+    },
+    "dev": {
+      "base": 812000000,
+      "episodes": 30,
+      "ticks": 90,
+      "amounts": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "schedules": [
+        "standard",
+        "phase",
+        "scrambled",
+        "crossmix"
+      ],
+      "profiles": [
+        "original",
+        "balanced",
+        "consume_bias",
+        "produce_bias"
+      ]
+    },
+    "dev_h90": {
+      "base": 813000000,
+      "episodes": 16,
+      "ticks": 90,
+      "amounts": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "schedules": [
+        "standard",
+        "scrambled_ood",
+        "alternate",
+        "blockmix"
+      ],
+      "profiles": [
+        "original",
+        "balanced",
+        "consume_bias",
+        "produce_bias"
+      ]
+    },
+    "exam": {
+      "base": 814000000,
+      "episodes": 40,
+      "ticks": 90,
+      "amounts": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "schedules": [
+        "standard",
+        "scrambled_ood",
+        "alternate",
+        "blockmix"
+      ],
+      "profiles": [
+        "original",
+        "balanced",
+        "consume_bias",
+        "produce_bias"
+      ]
+    },
+    "test": {
+      "base": 815000000,
+      "episodes": 40,
+      "ticks": 90,
+      "amounts": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "schedules": [
+        "scrambled_ood",
+        "alternate",
+        "blockmix"
+      ],
+      "profiles": [
+        "original",
+        "heldout_pattern"
+      ]
+    }
+  },
+  "variants": {
+    "long_reg003": 0.03,
+    "long_reg15": 0.15
+  },
+  "train": {
+    "steps": 600,
+    "eval_steps": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600
+    ],
+    "lr": 0.0004,
+    "batch": 192
+  },
+  "alphas": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "selection": "Max DEV 90-step exact H90 then per-step correct count and CE, only DEV teacher states; frozen before sealed new exam/test",
+  "limitations": [
+    "Mixed modes are recombinations of known typed laws, not arbitrary new causal physics",
+    "All 90-step episodes use teacher state until first error; equivalent to free rollout only for exact prefixes and deterministic external actions",
+    "No entity creation or newly typed relations",
+    "Teacher used only for training labels/dev/eval"
+  ],
+  "promotion_gate": "At least +10 percentage point H90 vs matched NC3 on new mixed EXAM and nonnegative transfer on 9-12 amounts/heldout profile, numeric invalid not increased, no standard group regression; still NC4 requires comparison to historical NC3 full gate and genuinely novel laws"
+}

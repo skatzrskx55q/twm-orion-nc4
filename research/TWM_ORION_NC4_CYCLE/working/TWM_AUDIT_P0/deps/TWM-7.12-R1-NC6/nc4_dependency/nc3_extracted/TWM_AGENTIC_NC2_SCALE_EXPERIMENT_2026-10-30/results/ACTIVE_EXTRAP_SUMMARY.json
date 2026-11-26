@@ -1,0 +1,49 @@
+{
+  "n": 36,
+  "teacher_actions_mean": 155.47222222222223,
+  "teacher_changed_ticks_mean": 87.83333333333333,
+  "v712_R1": {
+    "h90": 0,
+    "invalid_numeric_first": 0,
+    "mean_prefix": 3.8333333333333335,
+    "error_types": {
+      "miss": 32,
+      "extra": 0,
+      "both": 4,
+      "state_only": 0
+    }
+  },
+  "local_retrained": {
+    "h90": 2,
+    "invalid_numeric_first": 0,
+    "mean_prefix": 9.416666666666666,
+    "error_types": {
+      "miss": 22,
+      "extra": 0,
+      "both": 12,
+      "state_only": 0
+    }
+  },
+  "NC1": {
+    "h90": 2,
+    "invalid_numeric_first": 0,
+    "mean_prefix": 9.416666666666666,
+    "error_types": {
+      "miss": 22,
+      "extra": 0,
+      "both": 12,
+      "state_only": 0
+    }
+  },
+  "NC2": {
+    "h90": 4,
+    "invalid_numeric_first": 0,
+    "mean_prefix": 18.694444444444443,
+    "error_types": {
+      "miss": 15,
+      "extra": 0,
+      "both": 17,
+      "state_only": 0
+    }
+  }
+}

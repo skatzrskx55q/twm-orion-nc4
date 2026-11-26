@@ -1,0 +1,139 @@
+{
+  "study": "TWM Agentic-JEPA numeric penalty calibration (same architecture, no new weights)",
+  "preregistered_utc": "2026-10-30T03:58:08.758466+00:00",
+  "status": "FROZEN_BEFORE_NEW_EXAM",
+  "models": "frozen v7.12-R1 and frozen local_retrained, shared numeric head, candidate changes ONLY numeric multiplier",
+  "selection": "minimum mean cross-entropy on existing TRAIN-origin validation, grid [1,1.5,2,2.5,3,4], smallest multiplier tie-break",
+  "coefficients": {
+    "811": {
+      "lambda_original": 0.5,
+      "multiplier": 4.0,
+      "lambda_calibrated": 2.0,
+      "grid": [
+        {
+          "multiplier": 1.0,
+          "dev_cross_entropy": 0.3410170864475693
+        },
+        {
+          "multiplier": 1.5,
+          "dev_cross_entropy": 0.28853749903667375
+        },
+        {
+          "multiplier": 2.0,
+          "dev_cross_entropy": 0.25398980815555583
+        },
+        {
+          "multiplier": 2.5,
+          "dev_cross_entropy": 0.2279801548152098
+        },
+        {
+          "multiplier": 3.0,
+          "dev_cross_entropy": 0.20658343397207848
+        },
+        {
+          "multiplier": 4.0,
+          "dev_cross_entropy": 0.1728049943957065
+        }
+      ]
+    },
+    "812": {
+      "lambda_original": 2.0,
+      "multiplier": 2.0,
+      "lambda_calibrated": 4.0,
+      "grid": [
+        {
+          "multiplier": 1.0,
+          "dev_cross_entropy": 0.06002740008651622
+        },
+        {
+          "multiplier": 1.5,
+          "dev_cross_entropy": 0.04755149365054117
+        },
+        {
+          "multiplier": 2.0,
+          "dev_cross_entropy": 0.04721470199565866
+        },
+        {
+          "multiplier": 2.5,
+          "dev_cross_entropy": 0.04722794201435286
+        },
+        {
+          "multiplier": 3.0,
+          "dev_cross_entropy": 0.047249980050987676
+        },
+        {
+          "multiplier": 4.0,
+          "dev_cross_entropy": 0.04729508922820968
+        }
+      ]
+    },
+    "814": {
+      "lambda_original": 1.0,
+      "multiplier": 4.0,
+      "lambda_calibrated": 4.0,
+      "grid": [
+        {
+          "multiplier": 1.0,
+          "dev_cross_entropy": 0.1419622739364532
+        },
+        {
+          "multiplier": 1.5,
+          "dev_cross_entropy": 0.08706063343312849
+        },
+        {
+          "multiplier": 2.0,
+          "dev_cross_entropy": 0.06405233549821977
+        },
+        {
+          "multiplier": 2.5,
+          "dev_cross_entropy": 0.05535102500598631
+        },
+        {
+          "multiplier": 3.0,
+          "dev_cross_entropy": 0.052505667568919986
+        },
+        {
+          "multiplier": 4.0,
+          "dev_cross_entropy": 0.051756054103795655
+        }
+      ]
+    }
+  },
+  "source_checkpoints_sha256": {
+    "factorized_811.pt": "3728527211f5bc7bd94e8e285bb6ce4c5880ceb1b9bae8b5883f59ddb3326a51",
+    "factorized_812.pt": "f9611f66ad078437455da52af90664255626a26b48586f172e91320e46ca8cd1",
+    "factorized_814.pt": "aa83943f3c7ea6d7a781031971c16ebeb04302d62d3759cf8cd1b72902b2041d",
+    "local_reconstructed_811.pt": "beff18c5ac653439a1e6b88a5c2940d5b9529a26238889df1256ff8c6ed31680",
+    "local_reconstructed_812.pt": "e2c06322f29b6ab7a958d9f317315cf4fe15efc9736f586be9ea3e8bc758f11b",
+    "local_reconstructed_814.pt": "03fd92e65f52d70a7233fb5739413ca4ddbb9a27655b3c16cf759ffa09ba8cd1",
+    "numeric_reconstructed_811.pt": "17bcab4575ec40879f46f3b9d8396757d345418335e842c7d52bb2108bd12866",
+    "numeric_reconstructed_812.pt": "deb6eb09e6d7d9383bf6e971f0c5a17cf86cde175491895e68ec44ae16d1eb44",
+    "numeric_reconstructed_814.pt": "9f6ad30098f8251c7250f8eb63a440f1a7734c76c2db6e6f91e5054b7942ddef"
+  },
+  "new_exam": {
+    "base": 248000000,
+    "seeds": [
+      811,
+      812,
+      814
+    ],
+    "standard_per_seed": 20,
+    "scrambled_ood_per_seed": 30,
+    "blockmix_per_seed": 10,
+    "alternate_per_seed": 10,
+    "steps": 90,
+    "world_seed_formula": "base + seed*10000 + schedule_index*1000000 + episode_index*71",
+    "amount_formula": "1 + episode_index % 3",
+    "schedule_order": [
+      "standard",
+      "scrambled_ood",
+      "blockmix",
+      "alternate"
+    ],
+    "world_domain": "fresh_local_heldout",
+    "first_error": "stop per model after first incorrect transition; gold state used until first error"
+  },
+  "evidence_limits": "same known grammar, new world seeds not independently sealed structural OOD; original earlier OOD sets open and used as diagnostic only",
+  "gate": "compare calibrated vs local_retrained in paired fresh cases; prefer calibration only if OOD gain and numeric first violations do not increase; report seed spread and known-law regressions",
+  "do_not_modify_checkpoints": true
+}

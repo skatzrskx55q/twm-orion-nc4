@@ -1,0 +1,24 @@
+{
+  "evaluation_base": 196000000,
+  "replication_schedules": {
+    "standard": 30,
+    "scrambled_ood": 30,
+    "blockmix": 12,
+    "alternate": 12
+  },
+  "no_more_training": true,
+  "first_fresh_summary_already_seen": true,
+  "frozen_files_sha256": {
+    "local_candidate.py": "4ce376e93c7f126dcd09c3faf9cc5fb8bc286278fc55a49d1bcb25d393d50343",
+    "train_local.py": "fdae77e2869a39b05a64385a607116259945ac4cbe8aa0d9299453bb28fb6615",
+    "factor_model.py": "11be2c912bea35543e2e35aee79486c20b2e8c25b20f334589f335fe32dc3a53",
+    "numeric_model.py": "844a18fec3c893b58d7b93079dfe28cb7c76c73c6c58d61edacda55ff0112eff",
+    "exam_candidate.py": "cbdf570e0312d4c7977cc5bb30c7d2e446f38341d2c94152966098806f1493d5",
+    "checkpoints/local_reconstructed_811.pt": "beff18c5ac653439a1e6b88a5c2940d5b9529a26238889df1256ff8c6ed31680",
+    "checkpoints/local_reconstructed_812.pt": "e2c06322f29b6ab7a958d9f317315cf4fe15efc9736f586be9ea3e8bc758f11b",
+    "checkpoints/local_reconstructed_814.pt": "03fd92e65f52d70a7233fb5739413ca4ddbb9a27655b3c16cf759ffa09ba8cd1",
+    "checkpoints/numeric_reconstructed_811.pt": "17bcab4575ec40879f46f3b9d8396757d345418335e842c7d52bb2108bd12866",
+    "checkpoints/numeric_reconstructed_812.pt": "deb6eb09e6d7d9383bf6e971f0c5a17cf86cde175491895e68ec44ae16d1eb44",
+    "checkpoints/numeric_reconstructed_814.pt": "9f6ad30098f8251c7250f8eb63a440f1a7734c76c2db6e6f91e5054b7942ddef"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "seed": 811,
+  "original_dev": {
+    "low": 0.07132455355772435,
+    "high": 1.0605585561919724
+  },
+  "all_options": [
+    {
+      "step": 0,
+      "dev_low": 0.07132455355772435,
+      "dev_high": 1.0605585561919724,
+      "balanced_dev": 0.5659415548748483,
+      "passes_low_gate": true
+    },
+    {
+      "step": 60,
+      "dev_low": 0.08640539250009169,
+      "dev_high": 0.9172530843818094,
+      "balanced_dev": 0.5018292384409505,
+      "passes_low_gate": false
+    },
+    {
+      "step": 120,
+      "dev_low": 0.09466594606101353,
+      "dev_high": 0.8205710452166386,
+      "balanced_dev": 0.45761849563882606,
+      "passes_low_gate": false
+    },
+    {
+      "step": 180,
+      "dev_low": 0.09096683547486464,
+      "dev_high": 0.759258271791623,
+      "balanced_dev": 0.4251125536332438,
+      "passes_low_gate": false
+    },
+    {
+      "step": 240,
+      "dev_low": 0.08250949653183852,
+      "dev_high": 0.7117029689106857,
+      "balanced_dev": 0.3971062327212621,
+      "passes_low_gate": false
+    }
+  ],
+  "best_step": 0,
+  "training_counts": {
+    "low": 300,
+    "high": 300,
+    "boundary": 120
+  },
+  "dev_counts": {
+    "low": 80,
+    "high": 80
+  },
+  "train_histogram": {
+    "15": 56,
+    "12": 14,
+    "14": 195,
+    "7": 135,
+    "2": 21,
+    "11": 32,
+    "3": 39,
+    "13": 22,
+    "5": 13,
+    "10": 19,
+    "9": 7,
+    "4": 21,
+    "6": 17,
+    "0": 84,
+    "1": 24,
+    "8": 21
+  },
+  "hashes": {
+    "train": "e547f31db48cb34e4d07c3a2fdc88c6d0bb8f15e372408c0595fee9befee70fe",
+    "dev_low": "34aaf1300a511607b17f082a60874aa1f2a7ca3d7fe2d04e57823121601d6e7b",
+    "dev_high": "3b8815a858a8bd6f0ca630ead5d03d8b01601b1092826bd54019e8a02bac48bf",
+    "checkpoint": "71e1ab1a7d7bf59121059582094efd2464507cd87ee97ba87f4556848c37ffc5"
+  },
+  "elapsed_seconds": 1.68
+}

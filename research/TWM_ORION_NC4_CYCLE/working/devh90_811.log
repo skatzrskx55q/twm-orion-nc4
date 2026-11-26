@@ -1,0 +1,21 @@
+EVAL 811 dev_h90 8 / 12
+{
+  "NC3": {
+    "H90": 7,
+    "n": 12,
+    "numeric": 0,
+    "mean_prefix": 61.83
+  },
+  "residual_reg003": {
+    "H90": 7,
+    "n": 12,
+    "numeric": 1,
+    "mean_prefix": 66.67
+  },
+  "residual_reg15": {
+    "H90": 6,
+    "n": 12,
+    "numeric": 1,
+    "mean_prefix": 59.5
+  }
+}

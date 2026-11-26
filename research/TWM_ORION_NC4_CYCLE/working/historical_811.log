@@ -1,0 +1,3 @@
+HIST 811 standard_1_3 {'matched_NC3': {'H90': 16, 'numeric': 0}, 'prob_mean': {'H90': 16, 'numeric': 0}} t 39.5
+HIST 811 ood_1_3 {'matched_NC3': {'H90': 8, 'numeric': 0}, 'prob_mean': {'H90': 17, 'numeric': 0}} t 116.7
+HIST 811 ood_5_8 {'matched_NC3': {'H90': 4, 'numeric': 5}, 'prob_mean': {'H90': 9, 'numeric': 0}} t 158.1

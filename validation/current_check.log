@@ -1,0 +1,6 @@
+cwd: TWM_ORION_NC4_CYCLE
+command: python working/verify_release.py
+CLEAN REPLAY 811 3 new-EXAM H90 matched
+CLEAN REPLAY 812 3 new-EXAM H90 matched
+CLEAN REPLAY 814 3 new-EXAM H90 matched
+VERIFICATION PASS

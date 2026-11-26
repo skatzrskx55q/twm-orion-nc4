@@ -1,0 +1,28 @@
+{
+  "name": "TWM Agentic-JEPA NC2 mixed-scale local consistency",
+  "date": "2026-10-30",
+  "status": "PROTOCOL_FROZEN_BEFORE_TRAIN_AND_NEW_EXAM",
+  "hypothesis": "Fine-tuning the existing unary/pair FactorEnergy on TRAIN-origin 1..3 and 5..8 amount worlds with NC1 numeric penalty frozen can reduce first-error misses at 5..8 while preserving known 1..3 accuracy and first-error numeric safety. No new modules.",
+  "architecture": "Unmodified v7.11 base, FactorEnergy unary/pair from local_reconstructed, NumericConfidence original from R1, NC1 lambda fixed. Only unary/pair gradients.",
+  "train": {
+    "seeds": [811,812,814],
+    "low_amounts": [1,2,3], "high_amounts": [5,6,7,8],
+    "train_source_base": 337000000, "validation_source_base": 349000000,
+    "worlds_per_seed": {"low":300,"high":300,"boundary":120},
+    "validation_per_seed": {"low":80,"high":80},
+    "allowed_train_schedules": ["standard","phase","scrambled","crossmix"],
+    "steps":240, "batch_size":12, "lr":0.00008,"weight_decay":0.0002,"clip_grad":3.0,
+    "checkpoint_steps": [0,60,120,180,240],
+    "selection": "minimum balanced (low and high) dev cross-entropy; disqualify checkpoints with low DEV CE > 1.10 x original NC1 dev CE; if all fail retain original step0"
+  },
+  "evaluation": {
+    "world_domain": "nc2_sealed_eval", "new_base": 381000000,
+    "episodes_per_seed": {"standard_amount_1_3":20,"scrambled_ood_amount_1_3":24,"scrambled_ood_amount_5_8":12,"scrambled_ood_amount_9_12":12},
+    "steps":90,"world_seed_formula":"base + seed*10000 + schedule_index*1000000 + episode_index*71",
+    "endpoints":"first-error complete H90, first-error type, first-error numeric violations, average prefix, teacher edit density",
+    "arms":["v712_R1","local_retrained","NC1","NC2"],
+    "note":"Amounts 5..8 disclosed in an earlier stress and are not structurally blind; holdout worlds use fresh seeds. Amounts 9..12 test nominal extrapolation, but limited initial stock may make examples inactive. Report teacher edit rates."
+  },
+  "promotion_gate":"Do not replace NC1 unless fresh small-amount OOD and standard show no material regression, fresh high-amount H90 improves, and numeric first violations do not increase; independent structural OOD remains untested",
+  "prohibited":"No model selection on evaluation results; no software oracle numeric filter or repair during inference; do not modify frozen checkpoints"
+}

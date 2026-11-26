@@ -1,0 +1,15 @@
+{
+  "protocol_time":"2026-10-29", "baseline":"original v7.11 seeds 811,812,814", "seed_list":[811,812,814],
+  "hypothesis":"Diversifying typed law combinations in unchanged-architecture residual CE training can improve OOD vs an equal-budget old-history replay control without introducing asymmetric action bias.",
+  "train":{
+    "examples_per_seed":720,"replay_shared":240,"diversified_train_schedules":300,"offline_transfer_pairs":180,
+    "control":"720 standard/phase replay examples with same total budget",
+    "epochs":8,"batch_size":12,"steps":480,"optimizer":"AdamW", "lr":0.00012,"wd":0.0002,"clip_norm":3.0,
+    "loss":"unchanged full mask 16-way cross entropy; all parent parameters frozen",
+    "candidate_train_schedules":["standard","phase","scrambled","crossmix"],
+    "excluded_from_training":["scrambled_ood","blockmix","alternate"]
+  },
+  "test":{"seed_base":98230000,"case_seed":"seed_base+seed*10000+schedule_index*1000000+episode_index*71", "episodes_per_seed":{"standard":30,"scrambled_ood":30,"blockmix":12,"alternate":12},"horizon":90,"horizons":[1,4,8,16,32,90]},
+  "acceptance":{"scrambled_ood_gain_pp_at_least":15,"paired_seed_stratified_bootstrap_lower_gt_0":true,"standard_drop_mean_max_pp":5,"standard_drop_each_seed_max_pp":10,"invalid_numeric_first_errors_nonincrease":true},
+  "disclaimer":"Known synthetic grammar with unseen episode seeds, not blind new physics; teacher only in offline dataset generation or independent evaluation, never in neural selection. Baseline remains v7.11 until all checks pass."
+}

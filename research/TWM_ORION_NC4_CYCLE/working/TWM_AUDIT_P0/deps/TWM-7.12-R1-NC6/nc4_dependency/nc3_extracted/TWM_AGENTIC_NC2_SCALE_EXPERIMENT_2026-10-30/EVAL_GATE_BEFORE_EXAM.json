@@ -1,0 +1,7 @@
+{
+ "created_before_evaluation":true,
+ "primary":"H90 Scrambled OOD amount5..8, paired fixed three trained seeds",
+ "guardrails":"Small-scale standard H90 total no more than 1/60 below NC1; small-scale Scrambled OOD H90 total no more than 2/72 below NC1; first numeric violations across high-amount and small-scale OOD must not increase relative NC1",
+ "advance_to_followup_only_if":"Amount5..8 H90 gain >= 3/36 vs NC1 and all guardrails pass",
+ "other":"Amounts 9..12 separately described as extrapolation probe and not allowed to select model; no OOD rerun-based changes"
+}

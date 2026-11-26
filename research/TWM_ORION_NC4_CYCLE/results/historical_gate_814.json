@@ -1,0 +1,888 @@
+{
+  "seed": 814,
+  "source": "original NC3 official protocol",
+  "groups": {
+    "standard_1_3": {
+      "summary": {
+        "matched_NC3": {
+          "H90": 16,
+          "numeric": 0
+        },
+        "prob_mean": {
+          "H90": 16,
+          "numeric": 0
+        }
+      },
+      "cases": [
+        {
+          "seed": 814,
+          "world_seed": 466040000,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040071,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040142,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 261
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040213,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040284,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040355,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040426,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040497,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040568,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 261
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040639,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040710,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040781,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 261
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040852,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040923,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        },
+        {
+          "seed": 814,
+          "world_seed": 466040994,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 261
+        },
+        {
+          "seed": 814,
+          "world_seed": 466041065,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 262
+        }
+      ]
+    },
+    "ood_1_3": {
+      "summary": {
+        "matched_NC3": {
+          "H90": 18,
+          "numeric": 0
+        },
+        "prob_mean": {
+          "H90": 19,
+          "numeric": 0
+        }
+      },
+      "cases": [
+        {
+          "seed": 814,
+          "world_seed": 467040000,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 88,
+          "teacher_actions": 311
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040071,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": 10,
+            "prob_mean": 10
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 88,
+          "teacher_actions": 298
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040142,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 255
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040213,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 298
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040284,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 88,
+          "teacher_actions": 289
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040355,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 85,
+          "teacher_actions": 280
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040426,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 89,
+          "teacher_actions": 292
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040497,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": 11,
+            "prob_mean": 16
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 303
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040568,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 88,
+          "teacher_actions": 264
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040639,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 310
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040710,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 89,
+          "teacher_actions": 294
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040781,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 86,
+          "teacher_actions": 264
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040852,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 89,
+          "teacher_actions": 308
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040923,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": 42,
+            "prob_mean": 42
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 89,
+          "teacher_actions": 282
+        },
+        {
+          "seed": 814,
+          "world_seed": 467040994,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 88,
+          "teacher_actions": 258
+        },
+        {
+          "seed": 814,
+          "world_seed": 467041065,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 89,
+          "teacher_actions": 294
+        },
+        {
+          "seed": 814,
+          "world_seed": 467041136,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 89,
+          "teacher_actions": 285
+        },
+        {
+          "seed": 814,
+          "world_seed": 467041207,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": 31,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 88,
+          "teacher_actions": 264
+        },
+        {
+          "seed": 814,
+          "world_seed": 467041278,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 89,
+          "teacher_actions": 305
+        },
+        {
+          "seed": 814,
+          "world_seed": 467041349,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": 5,
+            "prob_mean": 5
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 87,
+          "teacher_actions": 292
+        },
+        {
+          "seed": 814,
+          "world_seed": 467041420,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 88,
+          "teacher_actions": 279
+        },
+        {
+          "seed": 814,
+          "world_seed": 467041491,
+          "amount": 1,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 306
+        },
+        {
+          "seed": 814,
+          "world_seed": 467041562,
+          "amount": 2,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 88,
+          "teacher_actions": 285
+        },
+        {
+          "seed": 814,
+          "world_seed": 467041633,
+          "amount": 3,
+          "first_errors": {
+            "matched_NC3": 6,
+            "prob_mean": 2
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 89,
+          "teacher_actions": 254
+        }
+      ]
+    },
+    "ood_5_8": {
+      "summary": {
+        "matched_NC3": {
+          "H90": 8,
+          "numeric": 0
+        },
+        "prob_mean": {
+          "H90": 8,
+          "numeric": 0
+        }
+      },
+      "cases": [
+        {
+          "seed": 814,
+          "world_seed": 468040000,
+          "amount": 5,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": 78
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 88,
+          "teacher_actions": 202
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040071,
+          "amount": 6,
+          "first_errors": {
+            "matched_NC3": 2,
+            "prob_mean": 14
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 89,
+          "teacher_actions": 194
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040142,
+          "amount": 7,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 78,
+          "teacher_actions": 114
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040213,
+          "amount": 8,
+          "first_errors": {
+            "matched_NC3": 2,
+            "prob_mean": 2
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 50,
+          "teacher_actions": 61
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040284,
+          "amount": 5,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 85,
+          "teacher_actions": 201
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040355,
+          "amount": 6,
+          "first_errors": {
+            "matched_NC3": 24,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 86,
+          "teacher_actions": 203
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040426,
+          "amount": 7,
+          "first_errors": {
+            "matched_NC3": 12,
+            "prob_mean": 12
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 75,
+          "teacher_actions": 106
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040497,
+          "amount": 8,
+          "first_errors": {
+            "matched_NC3": 11,
+            "prob_mean": 11
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 41,
+          "teacher_actions": 41
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040568,
+          "amount": 5,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 90,
+          "teacher_actions": 176
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040639,
+          "amount": 6,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 89,
+          "teacher_actions": 156
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040710,
+          "amount": 7,
+          "first_errors": {
+            "matched_NC3": 34,
+            "prob_mean": 34
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 79,
+          "teacher_actions": 105
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040781,
+          "amount": 8,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 0,
+          "teacher_actions": 0
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040852,
+          "amount": 5,
+          "first_errors": {
+            "matched_NC3": 8,
+            "prob_mean": 8
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 88,
+          "teacher_actions": 227
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040923,
+          "amount": 6,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 89,
+          "teacher_actions": 161
+        },
+        {
+          "seed": 814,
+          "world_seed": 468040994,
+          "amount": 7,
+          "first_errors": {
+            "matched_NC3": 4,
+            "prob_mean": 4
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 70,
+          "teacher_actions": 87
+        },
+        {
+          "seed": 814,
+          "world_seed": 468041065,
+          "amount": 8,
+          "first_errors": {
+            "matched_NC3": null,
+            "prob_mean": null
+          },
+          "invalid_numeric_first": {
+            "matched_NC3": 0,
+            "prob_mean": 0
+          },
+          "teacher_changed_ticks": 0,
+          "teacher_actions": 0
+        }
+      ]
+    }
+  }
+}

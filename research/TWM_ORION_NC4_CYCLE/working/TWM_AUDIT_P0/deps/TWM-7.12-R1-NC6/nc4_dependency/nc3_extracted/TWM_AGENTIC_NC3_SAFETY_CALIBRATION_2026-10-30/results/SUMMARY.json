@@ -1,0 +1,165 @@
+{
+  "standard_1_3": {
+    "n": 48,
+    "mean_teacher_actions": 261.8333333333333,
+    "NC1": {
+      "h90": 48,
+      "invalid_numeric_first": 0,
+      "mean_prefix": 90,
+      "by_seed": {
+        "811": 16,
+        "812": 16,
+        "814": 16
+      },
+      "error_types": {
+        "miss": 0,
+        "extra": 0,
+        "both": 0,
+        "state_only": 0
+      }
+    },
+    "NC2": {
+      "h90": 48,
+      "invalid_numeric_first": 0,
+      "mean_prefix": 90,
+      "by_seed": {
+        "811": 16,
+        "812": 16,
+        "814": 16
+      },
+      "error_types": {
+        "miss": 0,
+        "extra": 0,
+        "both": 0,
+        "state_only": 0
+      }
+    },
+    "NC3": {
+      "h90": 48,
+      "invalid_numeric_first": 0,
+      "mean_prefix": 90,
+      "by_seed": {
+        "811": 16,
+        "812": 16,
+        "814": 16
+      },
+      "error_types": {
+        "miss": 0,
+        "extra": 0,
+        "both": 0,
+        "state_only": 0
+      }
+    }
+  },
+  "ood_1_3": {
+    "n": 72,
+    "mean_teacher_actions": 285.18055555555554,
+    "NC1": {
+      "h90": 42,
+      "invalid_numeric_first": 1,
+      "mean_prefix": 64.417,
+      "by_seed": {
+        "811": 6,
+        "812": 20,
+        "814": 16
+      },
+      "error_types": {
+        "miss": 25,
+        "extra": 5,
+        "both": 0,
+        "state_only": 0
+      }
+    },
+    "NC2": {
+      "h90": 47,
+      "invalid_numeric_first": 1,
+      "mean_prefix": 69.778,
+      "by_seed": {
+        "811": 6,
+        "812": 20,
+        "814": 21
+      },
+      "error_types": {
+        "miss": 20,
+        "extra": 5,
+        "both": 0,
+        "state_only": 0
+      }
+    },
+    "NC3": {
+      "h90": 46,
+      "invalid_numeric_first": 0,
+      "mean_prefix": 70.431,
+      "by_seed": {
+        "811": 8,
+        "812": 20,
+        "814": 18
+      },
+      "error_types": {
+        "miss": 26,
+        "extra": 0,
+        "both": 0,
+        "state_only": 0
+      }
+    }
+  },
+  "ood_5_8": {
+    "n": 48,
+    "mean_teacher_actions": 132.77083333333334,
+    "NC1": {
+      "h90": 12,
+      "invalid_numeric_first": 11,
+      "mean_prefix": 32.938,
+      "by_seed": {
+        "811": 2,
+        "812": 5,
+        "814": 5
+      },
+      "error_types": {
+        "miss": 22,
+        "extra": 12,
+        "both": 2,
+        "state_only": 0
+      }
+    },
+    "NC2": {
+      "h90": 16,
+      "invalid_numeric_first": 11,
+      "mean_prefix": 37.979,
+      "by_seed": {
+        "811": 2,
+        "812": 9,
+        "814": 5
+      },
+      "error_types": {
+        "miss": 17,
+        "extra": 13,
+        "both": 2,
+        "state_only": 0
+      }
+    },
+    "NC3": {
+      "h90": 21,
+      "invalid_numeric_first": 5,
+      "mean_prefix": 46.229,
+      "by_seed": {
+        "811": 4,
+        "812": 9,
+        "814": 8
+      },
+      "error_types": {
+        "miss": 20,
+        "extra": 5,
+        "both": 2,
+        "state_only": 0
+      }
+    }
+  },
+  "gate": {
+    "high_nondecrease": true,
+    "low_drop_le2": true,
+    "std_drop_le1": true,
+    "numeric_le_nc1": true,
+    "passed": true
+  }
+}

@@ -1,0 +1,5 @@
+INFO 811 typed_recombination 8
+INFO 811 typed_recombination 16
+INFO 811 typed_recombination 24
+INFO 811 typed_recombination 32
+INFORMATIVE 811 typed_recombination H90 {'matched_NC3': 11, 'prob_mean': 16} numeric {'matched_NC3': 1, 'prob_mean': 0} mean_teacher_changed 54.5625 mean_teacher_actions 101.0 duration 65.4

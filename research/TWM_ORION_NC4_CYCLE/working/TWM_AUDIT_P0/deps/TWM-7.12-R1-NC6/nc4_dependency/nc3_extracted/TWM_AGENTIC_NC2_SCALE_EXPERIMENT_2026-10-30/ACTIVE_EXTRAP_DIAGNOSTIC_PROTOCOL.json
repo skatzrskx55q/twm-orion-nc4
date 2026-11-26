@@ -1,0 +1,9 @@
+{
+ "status":"DIAGNOSTIC_ONLY_DECLARED_BEFORE_EXECUTION_AFTER_PRIMARY_EXAM",
+ "purpose":"Correct a discovered inactive amount9..12 stress design, without selecting or training models on results",
+ "seed_formula":"base 493000000 + training_seed*10000 + episode*131",
+ "seeds":[811,812,814],"episodes_per_seed":12,"steps":90,"amounts":[9,10,11,12],"schedule":"scrambled_ood",
+ "initialization":"cap = 2*amount+8+(ep%3), stock for even nodes = amount+2+(ep%3), for odd nodes = 1+(ep%2), so first actions are feasible; same world shared across arms",
+ "measures":"H90 and first error, numeric first violations, teacher actions over 90 steps",
+ "limitation":"Changes both amounts and capacity range outside original training domain; descriptive structural-numeric stress only; NOT blind gate or evidence of successful broad OOD"
+}

@@ -1,0 +1,17 @@
+{
+  "comparison": "calibrated minus local_retrained",
+  "schedule": "scrambled_ood",
+  "n": 90,
+  "wins": 23,
+  "losses": 2,
+  "ties": 65,
+  "delta": 0.23333333333333334,
+  "bootstrap_95_percentile": [
+    0.13333333333333333,
+    0.3333333333333333
+  ],
+  "bootstrap_n": 20000,
+  "bootstrap_rng_seed": 2601030,
+  "bootstrap_unit": "episode, stratified within 3 fixed training seeds",
+  "limits": "does not quantify uncertainty over new trained seeds or law families"
+}

@@ -1,0 +1,4 @@
+DATA train 812 4160 sec 29.97
+DATA dev 812 832 sec 5.34
+TRAIN 812 residual_reg003 {'step': 450, 'n': 832, 'correct': 825, 'accuracy': 0.9915865384615384, 'ce': 0.05191703885793686}
+TRAIN 812 residual_reg15 {'step': 450, 'n': 832, 'correct': 820, 'accuracy': 0.9855769230769231, 'ce': 0.06331881135702133}

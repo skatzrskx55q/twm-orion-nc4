@@ -1,0 +1,883 @@
+{
+  "seed": 812,
+  "split": "test",
+  "summary": {
+    "matched_NC3": {
+      "H90": 32,
+      "n": 32,
+      "mean_prefix": 90.0,
+      "numeric_first_errors": 0
+    },
+    "norm_mean": {
+      "H90": 32,
+      "n": 32,
+      "mean_prefix": 90.0,
+      "numeric_first_errors": 0
+    },
+    "prob_mean": {
+      "H90": 32,
+      "n": 32,
+      "mean_prefix": 90.0,
+      "numeric_first_errors": 0
+    },
+    "raw_mean": {
+      "H90": 32,
+      "n": 32,
+      "mean_prefix": 90.0,
+      "numeric_first_errors": 0
+    },
+    "v811": {
+      "H90": 32,
+      "n": 32,
+      "mean_prefix": 90.0,
+      "numeric_first_errors": 0
+    },
+    "v812": {
+      "H90": 32,
+      "n": 32,
+      "mean_prefix": 90.0,
+      "numeric_first_errors": 0
+    },
+    "v814": {
+      "H90": 32,
+      "n": 32,
+      "mean_prefix": 90.0,
+      "numeric_first_errors": 0
+    }
+  },
+  "rows": [
+    {
+      "ws": 815573052,
+      "amount": 9,
+      "schedule": "blockmix",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815573725,
+      "amount": 10,
+      "schedule": "scrambled_ood",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815574398,
+      "amount": 11,
+      "schedule": "alternate",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815575071,
+      "amount": 12,
+      "schedule": "blockmix",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815575744,
+      "amount": 9,
+      "schedule": "scrambled_ood",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815576417,
+      "amount": 10,
+      "schedule": "alternate",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815577090,
+      "amount": 11,
+      "schedule": "blockmix",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815577763,
+      "amount": 12,
+      "schedule": "scrambled_ood",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815578436,
+      "amount": 9,
+      "schedule": "alternate",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815579109,
+      "amount": 10,
+      "schedule": "blockmix",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815579782,
+      "amount": 11,
+      "schedule": "scrambled_ood",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815580455,
+      "amount": 12,
+      "schedule": "alternate",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815581128,
+      "amount": 9,
+      "schedule": "blockmix",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815581801,
+      "amount": 10,
+      "schedule": "scrambled_ood",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815582474,
+      "amount": 11,
+      "schedule": "alternate",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815583147,
+      "amount": 12,
+      "schedule": "blockmix",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815583820,
+      "amount": 9,
+      "schedule": "scrambled_ood",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815584493,
+      "amount": 10,
+      "schedule": "alternate",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815585166,
+      "amount": 11,
+      "schedule": "blockmix",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815585839,
+      "amount": 12,
+      "schedule": "scrambled_ood",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815586512,
+      "amount": 9,
+      "schedule": "alternate",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815587185,
+      "amount": 10,
+      "schedule": "blockmix",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815587858,
+      "amount": 11,
+      "schedule": "scrambled_ood",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815588531,
+      "amount": 12,
+      "schedule": "alternate",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815589204,
+      "amount": 9,
+      "schedule": "blockmix",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815589877,
+      "amount": 10,
+      "schedule": "scrambled_ood",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815590550,
+      "amount": 11,
+      "schedule": "alternate",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815591223,
+      "amount": 12,
+      "schedule": "blockmix",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815591896,
+      "amount": 9,
+      "schedule": "scrambled_ood",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815592569,
+      "amount": 10,
+      "schedule": "alternate",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815593242,
+      "amount": 11,
+      "schedule": "blockmix",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    },
+    {
+      "ws": 815593915,
+      "amount": 12,
+      "schedule": "scrambled_ood",
+      "profile": "original",
+      "teacher_changed_ticks": 0,
+      "teacher_actions": 0,
+      "first": {
+        "matched_NC3": null,
+        "norm_mean": null,
+        "prob_mean": null,
+        "raw_mean": null,
+        "v811": null,
+        "v812": null,
+        "v814": null
+      },
+      "first_numeric": {
+        "matched_NC3": 0,
+        "norm_mean": 0,
+        "prob_mean": 0,
+        "raw_mean": 0,
+        "v811": 0,
+        "v812": 0,
+        "v814": 0
+      }
+    }
+  ],
+  "duration": 102.9
+}

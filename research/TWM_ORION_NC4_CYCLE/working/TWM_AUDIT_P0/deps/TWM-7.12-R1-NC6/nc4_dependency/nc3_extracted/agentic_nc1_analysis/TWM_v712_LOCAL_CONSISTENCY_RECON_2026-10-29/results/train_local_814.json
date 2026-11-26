@@ -1,0 +1,52 @@
+{
+  "seed": 814,
+  "train_n": 720,
+  "dev_n": 120,
+  "train_sha": "8a8cc85f588150f0efbcddbd44ac176a50a46ad5993ff127cfaffebdfa57d116",
+  "dev_sha": "a467f31be1d061bab8b405f0871acb627d447fecc94a4192e9f3cfa1c436186a",
+  "train_classes": {
+    "7": 139,
+    "14": 179,
+    "11": 85,
+    "12": 9,
+    "6": 17,
+    "3": 13,
+    "9": 65,
+    "15": 146,
+    "13": 54,
+    "5": 3,
+    "10": 4,
+    "4": 2,
+    "1": 3,
+    "2": 1
+  },
+  "trace": [
+    [
+      1,
+      0.055069,
+      0.15878
+    ],
+    [
+      120,
+      0.021232,
+      0.14927
+    ],
+    [
+      240,
+      0.095759,
+      0.146609
+    ],
+    [
+      360,
+      0.382625,
+      0.141962
+    ]
+  ],
+  "best_step": 360,
+  "dev_ce": 0.1419622739364532,
+  "elapsed_s": 3.12,
+  "numeric_lambda": 1.0,
+  "checkpoint_sha256": "03fd92e65f52d70a7233fb5739413ca4ddbb9a27655b3c16cf759ffa09ba8cd1",
+  "frozen_v711_verified": true,
+  "frozen_numeric_verified": true
+}

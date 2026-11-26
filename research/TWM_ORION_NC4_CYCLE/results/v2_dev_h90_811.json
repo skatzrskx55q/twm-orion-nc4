@@ -1,0 +1,455 @@
+{
+  "seed": 811,
+  "split": "dev_h90",
+  "protocol_sha256": "bd751f35b5e5f3607ee1f8877b5d8e5b29a95a64934d8b3367f0023087a339dc",
+  "cases": [
+    {
+      "world_seed": 823560031,
+      "amount": 8,
+      "schedule": "blockmix",
+      "profile": "produce_bias",
+      "teacher_changed_ticks": 32,
+      "teacher_actions": 32,
+      "models": {
+        "NC3": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823560704,
+      "amount": 1,
+      "schedule": "standard",
+      "profile": "original",
+      "teacher_changed_ticks": 90,
+      "teacher_actions": 262,
+      "models": {
+        "NC3": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823561377,
+      "amount": 2,
+      "schedule": "scrambled_ood",
+      "profile": "balanced",
+      "teacher_changed_ticks": 11,
+      "teacher_actions": 20,
+      "models": {
+        "NC3": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823562050,
+      "amount": 3,
+      "schedule": "alternate",
+      "profile": "consume_bias",
+      "teacher_changed_ticks": 89,
+      "teacher_actions": 106,
+      "models": {
+        "NC3": {
+          "H90": 0,
+          "prefix": 0,
+          "first_error": 1,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823562723,
+      "amount": 5,
+      "schedule": "blockmix",
+      "profile": "produce_bias",
+      "teacher_changed_ticks": 40,
+      "teacher_actions": 66,
+      "models": {
+        "NC3": {
+          "H90": 0,
+          "prefix": 10,
+          "first_error": 11,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 0,
+          "prefix": 5,
+          "first_error": 6,
+          "numeric_invalid_first": 1
+        },
+        "long_reg15": {
+          "H90": 0,
+          "prefix": 5,
+          "first_error": 6,
+          "numeric_invalid_first": 1
+        }
+      }
+    },
+    {
+      "world_seed": 823563396,
+      "amount": 6,
+      "schedule": "standard",
+      "profile": "original",
+      "teacher_changed_ticks": 90,
+      "teacher_actions": 252,
+      "models": {
+        "NC3": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823564069,
+      "amount": 7,
+      "schedule": "scrambled_ood",
+      "profile": "balanced",
+      "teacher_changed_ticks": 71,
+      "teacher_actions": 111,
+      "models": {
+        "NC3": {
+          "H90": 0,
+          "prefix": 4,
+          "first_error": 5,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 0,
+          "prefix": 65,
+          "first_error": 66,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 0,
+          "prefix": 22,
+          "first_error": 23,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823564742,
+      "amount": 8,
+      "schedule": "alternate",
+      "profile": "consume_bias",
+      "teacher_changed_ticks": 44,
+      "teacher_actions": 73,
+      "models": {
+        "NC3": {
+          "H90": 0,
+          "prefix": 9,
+          "first_error": 10,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 0,
+          "prefix": 18,
+          "first_error": 19,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 0,
+          "prefix": 12,
+          "first_error": 13,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823565415,
+      "amount": 1,
+      "schedule": "blockmix",
+      "profile": "produce_bias",
+      "teacher_changed_ticks": 51,
+      "teacher_actions": 93,
+      "models": {
+        "NC3": {
+          "H90": 0,
+          "prefix": 0,
+          "first_error": 1,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 0,
+          "prefix": 0,
+          "first_error": 1,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 0,
+          "prefix": 0,
+          "first_error": 1,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823566088,
+      "amount": 2,
+      "schedule": "standard",
+      "profile": "original",
+      "teacher_changed_ticks": 90,
+      "teacher_actions": 262,
+      "models": {
+        "NC3": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823566761,
+      "amount": 3,
+      "schedule": "scrambled_ood",
+      "profile": "balanced",
+      "teacher_changed_ticks": 74,
+      "teacher_actions": 123,
+      "models": {
+        "NC3": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823567434,
+      "amount": 5,
+      "schedule": "alternate",
+      "profile": "consume_bias",
+      "teacher_changed_ticks": 59,
+      "teacher_actions": 64,
+      "models": {
+        "NC3": {
+          "H90": 0,
+          "prefix": 10,
+          "first_error": 11,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823568107,
+      "amount": 6,
+      "schedule": "blockmix",
+      "profile": "produce_bias",
+      "teacher_changed_ticks": 80,
+      "teacher_actions": 126,
+      "models": {
+        "NC3": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 0,
+          "prefix": 12,
+          "first_error": 13,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823568780,
+      "amount": 7,
+      "schedule": "standard",
+      "profile": "original",
+      "teacher_changed_ticks": 90,
+      "teacher_actions": 164,
+      "models": {
+        "NC3": {
+          "H90": 0,
+          "prefix": 12,
+          "first_error": 13,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 1,
+          "prefix": 90,
+          "first_error": null,
+          "numeric_invalid_first": 0
+        }
+      }
+    },
+    {
+      "world_seed": 823569453,
+      "amount": 8,
+      "schedule": "scrambled_ood",
+      "profile": "balanced",
+      "teacher_changed_ticks": 55,
+      "teacher_actions": 57,
+      "models": {
+        "NC3": {
+          "H90": 0,
+          "prefix": 26,
+          "first_error": 27,
+          "numeric_invalid_first": 1
+        },
+        "long_reg003": {
+          "H90": 0,
+          "prefix": 26,
+          "first_error": 27,
+          "numeric_invalid_first": 1
+        },
+        "long_reg15": {
+          "H90": 0,
+          "prefix": 26,
+          "first_error": 27,
+          "numeric_invalid_first": 1
+        }
+      }
+    },
+    {
+      "world_seed": 823570126,
+      "amount": 1,
+      "schedule": "alternate",
+      "profile": "consume_bias",
+      "teacher_changed_ticks": 90,
+      "teacher_actions": 315,
+      "models": {
+        "NC3": {
+          "H90": 0,
+          "prefix": 1,
+          "first_error": 2,
+          "numeric_invalid_first": 0
+        },
+        "long_reg003": {
+          "H90": 0,
+          "prefix": 11,
+          "first_error": 12,
+          "numeric_invalid_first": 0
+        },
+        "long_reg15": {
+          "H90": 0,
+          "prefix": 11,
+          "first_error": 12,
+          "numeric_invalid_first": 0
+        }
+      }
+    }
+  ]
+}

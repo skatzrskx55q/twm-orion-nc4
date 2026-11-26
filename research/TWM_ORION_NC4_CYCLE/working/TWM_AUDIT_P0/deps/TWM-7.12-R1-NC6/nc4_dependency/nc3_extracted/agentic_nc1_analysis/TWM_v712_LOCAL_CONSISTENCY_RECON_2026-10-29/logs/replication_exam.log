@@ -1,0 +1,13 @@
+EXAM replication 811 standard 30 {'v711': 29, 'factorized': 28, 'v712_R1': 28, 'local_retrained': 29} seconds 18.6
+EXAM replication 811 scrambled_ood 30 {'v711': 0, 'factorized': 0, 'v712_R1': 1, 'local_retrained': 0} seconds 5.4
+EXAM replication 811 blockmix 12 {'v711': 0, 'factorized': 0, 'v712_R1': 0, 'local_retrained': 2} seconds 2.4
+EXAM replication 811 alternate 12 {'v711': 9, 'factorized': 7, 'v712_R1': 7, 'local_retrained': 8} seconds 4.7
+EXAM replication 812 standard 30 {'v711': 25, 'factorized': 27, 'v712_R1': 27, 'local_retrained': 30} seconds 16.9
+EXAM replication 812 scrambled_ood 30 {'v711': 0, 'factorized': 1, 'v712_R1': 10, 'local_retrained': 21} seconds 16.1
+EXAM replication 812 blockmix 12 {'v711': 0, 'factorized': 0, 'v712_R1': 11, 'local_retrained': 10} seconds 6.7
+EXAM replication 812 alternate 12 {'v711': 6, 'factorized': 7, 'v712_R1': 9, 'local_retrained': 9} seconds 5.2
+EXAM replication 814 standard 30 {'v711': 9, 'factorized': 29, 'v712_R1': 30, 'local_retrained': 30} seconds 16.0
+EXAM replication 814 scrambled_ood 30 {'v711': 1, 'factorized': 0, 'v712_R1': 2, 'local_retrained': 8} seconds 9.1
+EXAM replication 814 blockmix 12 {'v711': 1, 'factorized': 0, 'v712_R1': 1, 'local_retrained': 3} seconds 3.4
+EXAM replication 814 alternate 12 {'v711': 8, 'factorized': 6, 'v712_R1': 6, 'local_retrained': 10} seconds 6.1
+SUMMARY replication {'standard': {'v711': (63, 90, 3), 'factorized': (84, 90, 1), 'v712_R1': (85, 90, 0), 'local_retrained': (89, 90, 0)}, 'scrambled_ood': {'v711': (1, 90, 6), 'factorized': (1, 90, 12), 'v712_R1': (13, 90, 2), 'local_retrained': (29, 90, 4)}, 'blockmix': {'v711': (1, 36, 1), 'factorized': (0, 36, 9), 'v712_R1': (12, 36, 0), 'local_retrained': (15, 36, 0)}, 'alternate': {'v711': (23, 36, 5), 'factorized': (20, 36, 7), 'v712_R1': (22, 36, 1), 'local_retrained': (27, 36, 3)}}

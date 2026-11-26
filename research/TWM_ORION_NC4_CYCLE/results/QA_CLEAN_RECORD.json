@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-06",
+  "project": "TWM ORION NC4",
+  "clean_source_copy": true,
+  "path_isolated": true,
+  "replay": "3 new EXAM H90 per seed (9 episodes) exact first error + numeric diagnostic",
+  "historical_original_gate": "all 168 episodes original NC3 results first_error/numeric match original archive",
+  "protocol_hashes": "all 4 protocol SHA256 validated",
+  "checkpoint_loading": "all original three NC3 models loaded under Python 3.13 CPU",
+  "output": "CLEAN REPLAY 811 3 new-EXAM H90 matched\nCLEAN REPLAY 812 3 new-EXAM H90 matched\nCLEAN REPLAY 814 3 new-EXAM H90 matched\nVERIFICATION PASS",
+  "status": "PASS",
+  "runtime_sec": 20.69
+}
